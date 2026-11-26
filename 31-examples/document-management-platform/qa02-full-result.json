@@ -1,0 +1,13 @@
+{
+  "python": "3.14.7",
+  "sqlite": "3.54.1",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "qa02": {
+    "outage_seconds": 600,
+    "pending_before_restart": 12001,
+    "continued_seconds": 300,
+    "catchup_seconds": 0.544162,
+    "reconciled": 18001,
+    "lost": 0
+  }
+}

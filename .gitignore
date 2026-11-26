@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+/.tmp/
+
+# Local files and build output
+.DS_Store
+.claude/settings.local.json
+/31-examples/document-management-platform/device-io/proc_io

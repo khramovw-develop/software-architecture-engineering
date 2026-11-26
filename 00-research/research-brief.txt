@@ -1,0 +1,4371 @@
+Ниже единый мастер-промпт для Codex. Я объединил предыдущие обсуждения, книги, стандарты, методологии, архитектурные уровни, принципы проектирования и требования к конечному результату.
+
+Задача сформулирована не как создание очередного конспекта книг, а как разработка полноценной инженерной базы знаний и методологии проектирования программного обеспечения, которую впоследствии смогут использовать как люди, так и AI-агенты.
+
+# Software Architecture & Engineering Framework
+
+## 1. Постановка задачи
+
+Необходимо провести комплексное исследование признанных источников в области программной инженерии, проектирования программного обеспечения, системной архитектуры, объектно-ориентированного программирования, функционального программирования, архитектурных паттернов, проектирования бизнес-доменов, производительности, безопасности, надёжности и сопровождаемости программных систем.
+
+На основании этого исследования необходимо создать фундаментальную, структурированную, расширяемую и практически применимую базу инженерных знаний — **Software Architecture & Engineering Framework**.
+
+Это не должен быть поверхностный сборник определений, краткий пересказ книг или набор субъективных рекомендаций.
+
+Необходимо создать целостную систему знаний, которая позволит выступать в роли квалифицированного Software Architect, System Architect, Solution Architect, Software Engineer и Technical Lead, последовательно проектировать программные системы различного масштаба, отдельные приложения, функциональные модули, компоненты, сервисы, классы, интерфейсы и функции.
+
+Система знаний должна охватывать как высокоуровневую архитектуру (High-Level Design), так и низкоуровневую архитектуру (Low-Level Design), обеспечивая согласованность архитектурных решений на всех уровнях.
+
+Конечный результат должен быть пригоден для использования:
+
+- Архитекторами программного обеспечения.
+- Senior Software Engineers.
+- Technical Leads.
+- Full-stack Engineers.
+- Frontend Engineers.
+- Backend Engineers.
+- AI Coding Agents.
+- Codex.
+- Claude Code.
+- Другими автономными и полуавтономными агентами разработки.
+
+База знаний должна стать основой для принятия инженерных решений, проектирования новых систем, разработки отдельных модулей, анализа существующей архитектуры, проведения архитектурных ревью, рефакторинга и контроля качества реализации.
+
+---
+
+# 2. Основная цель
+
+Главная цель заключается не в максимальном использовании архитектурных паттернов, абстракций или принципов программирования.
+
+Главная цель — создание программного обеспечения, которое обладает необходимыми характеристиками качества при минимально достаточной архитектурной сложности.
+
+Необходимо обеспечить систематизированный подход к следующим характеристикам:
+
+- Функциональная корректность.
+- Производительность.
+- Эффективность использования вычислительных ресурсов.
+- Сопровождаемость.
+- Расширяемость.
+- Гибкость.
+- Масштабируемость.
+- Надёжность.
+- Отказоустойчивость.
+- Безопасность.
+- Тестируемость.
+- Читаемость.
+- Модульность.
+- Повторное использование компонентов.
+- Предсказуемость поведения.
+- Совместимость.
+- Независимость компонентов.
+- Возможность замены реализаций.
+- Управляемость зависимостей.
+- Наблюдаемость.
+- Восстанавливаемость.
+- Простота развёртывания.
+- Возможность эволюционного развития.
+- Снижение технического долга.
+- Снижение стоимости разработки и сопровождения.
+- Снижение когнитивной нагрузки на разработчиков.
+- Снижение рисков возникновения дефектов.
+
+Каждое существенное архитектурное решение должно оцениваться с позиции его влияния на характеристики качества программного обеспечения.
+
+Архитектурные паттерны, принципы, методологии и практики необходимо рассматривать как инструменты достижения конкретных целей, а не как самоцель.
+
+---
+
+# 3. Требования к достоверности информации
+
+Исследование должно основываться исключительно на проверяемых и заслуживающих доверия источниках.
+
+Приоритет источников:
+
+1. Международные стандарты.
+2. Официальные материалы профессиональных инженерных организаций.
+3. Научные публикации.
+4. Академические исследования.
+5. Оригинальные работы авторов архитектурных концепций.
+6. Признанная профессиональная литература.
+7. Официальная техническая документация.
+8. Авторские статьи и официальные каталоги паттернов.
+9. Проверяемые инженерные исследования.
+10. Документированные результаты практического применения.
+
+Необходимо избегать использования непроверенных блогов, случайных публикаций, маркетинговых материалов и субъективных утверждений без достаточного обоснования.
+
+Запрещается:
+
+- Выдумывать определения.
+- Выдумывать источники.
+- Выдумывать цитаты.
+- Выдумывать научные исследования.
+- Выдумывать ссылки.
+- Приписывать авторам утверждения, которых они не делали.
+- Утверждать, что книга была полностью изучена, если доступно только её оглавление или отдельные фрагменты.
+- Представлять субъективную рекомендацию как научно доказанный факт.
+- Представлять популярную инженерную практику как универсально правильное решение.
+- Подменять содержание оригинальных источников автоматически сгенерированными предположениями.
+- Создавать искусственные универсальные правила без обоснования.
+
+Для каждого существенного определения, принципа, паттерна или утверждения необходимо указывать источник.
+
+По возможности необходимо указывать:
+
+- Название источника.
+- Автора.
+- Год публикации.
+- Издание.
+- Главу.
+- Раздел.
+- Страницу, если она достоверно известна.
+- Ссылку на оригинальный источник.
+- Тип источника.
+- Статус доступности.
+- Дату проверки источника.
+
+Необходимо различать следующие категории информации:
+
+- Standard — положение официального стандарта.
+- Definition — определение из первоисточника.
+- Research Finding — результат исследования.
+- Author Recommendation — рекомендация конкретного автора.
+- Engineering Practice — распространённая инженерная практика.
+- Contextual Recommendation — рекомендация, применимая в определённых условиях.
+- Framework Synthesis — систематизация нескольких источников.
+- Original Example — самостоятельно разработанный пример.
+- Hypothesis — гипотеза, требующая проверки.
+- Experimental Evidence — результат экспериментальной проверки.
+
+Если разные авторы предлагают противоречащие друг другу подходы, необходимо представить обе позиции, объяснить контекст и описать компромиссы.
+
+Необходимо соблюдать авторские права. Использовать легально доступные материалы, официальные фрагменты, открытые публикации, авторские справочники и приобретённые пользователем источники, если они предоставлены.
+
+Не воспроизводить книги целиком. Создавать самостоятельный тематический синтез с корректным указанием первоисточников.
+
+---
+
+# 4. Фундаментальные источники
+
+## 4.1. Международные стандарты и профессиональные организации
+
+### IEEE Computer Society
+
+Software Engineering Body of Knowledge — SWEBOK.
+
+Использовать актуальную официально доступную редакцию.
+
+Рассматривать SWEBOK как один из основных источников для определения полноты охвата областей программной инженерии.
+
+Источники:
+
+[https://www.computer.org/education/bodies-of-knowledge/software-engineering](https://www.computer.org/education/bodies-of-knowledge/software-engineering)
+
+[https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf](https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf)
+
+Проверить актуальность ссылок и наличие более новых официальных редакций.
+
+### ISO/IEC 25010:2023
+
+Systems and software engineering — Systems and software Quality Requirements and Evaluation — Product quality model.
+
+Использовать модель качества программного продукта для систематизации характеристик качества.
+
+[https://www.iso.org/standard/78176.html](https://www.iso.org/standard/78176.html)
+
+### ISO/IEC/IEEE 42010
+
+Architecture Description.
+
+Изучить принципы описания архитектуры, архитектурные представления, точки зрения заинтересованных сторон и архитектурные модели.
+
+Проверить актуальную редакцию стандарта.
+
+### Дополнительные стандарты
+
+Исследовать применимость следующих стандартов:
+
+- ISO/IEC/IEEE 12207 — Software Life Cycle Processes.
+- ISO/IEC/IEEE 29148 — Requirements Engineering.
+- ISO/IEC 25023 — Measurement of System and Software Product Quality.
+- ISO/IEC 25040 — Evaluation Process.
+- ISO/IEC 27001 — Information Security Management.
+- Другие релевантные стандарты, обнаруженные в процессе исследования.
+
+Не утверждать, что полные тексты стандартов изучены, если доступны только официальные описания.
+
+---
+
+## 4.2. Carnegie Mellon University — Software Engineering Institute
+
+Исследовать работы Software Engineering Institute, посвящённые проектированию и оценке архитектуры.
+
+### Software Architecture in Practice
+
+Авторы:
+
+- Len Bass.
+- Paul Clements.
+- Rick Kazman.
+
+Изучить:
+
+- Architecture Drivers.
+- Quality Attributes.
+- Architectural Tactics.
+- Quality Attribute Scenarios.
+- Architecture Evaluation.
+- Architecture Trade-offs.
+- Architecture Risks.
+- Performance.
+- Availability.
+- Modifiability.
+- Security.
+- Testability.
+- Interoperability.
+- Deployability.
+
+Официальный источник:
+
+[https://www.sei.cmu.edu/library/software-architecture-in-practice-fourth-edition/](https://www.sei.cmu.edu/library/software-architecture-in-practice-fourth-edition/)
+
+### Architecture Tradeoff Analysis Method — ATAM
+
+Изучить оригинальную методологию оценки архитектуры.
+
+[https://www.sei.cmu.edu/library/the-architecture-tradeoff-analysis-method/](https://www.sei.cmu.edu/library/the-architecture-tradeoff-analysis-method/)
+
+Изучить:
+
+- Architecture Evaluation.
+- Quality Attribute Utility Tree.
+- Sensitivity Points.
+- Trade-off Points.
+- Risks.
+- Non-risks.
+- Architectural Approaches.
+- Stakeholder Scenarios.
+- Risk Themes.
+
+### Attribute-Driven Design — ADD
+
+Исследовать методологию проектирования архитектуры на основании архитектурно значимых требований и характеристик качества.
+
+Использовать официальные материалы Software Engineering Institute.
+
+### Дополнительные методологии SEI
+
+Исследовать применимость:
+
+- Software Architecture Analysis Method.
+- Architecture-Level Modifiability Analysis.
+- Cost Benefit Analysis Method.
+- Quality Attribute Workshops.
+- Других официально документированных методологий.
+
+---
+
+# 5. Основная профессиональная литература
+
+Необходимо исследовать следующие книги, официальные материалы авторов, доступные главы, каталоги и сопутствующие публикации.
+
+## 5.1. Object-Oriented Design и Design Patterns
+
+### Design Patterns: Elements of Reusable Object-Oriented Software
+
+Авторы:
+
+- Erich Gamma.
+- Richard Helm.
+- Ralph Johnson.
+- John Vlissides.
+
+Gang of Four.
+
+Изучить все 23 классических паттерна проектирования, принципы объектного проектирования, композицию, наследование, делегирование и распределение ответственности.
+
+### Dive Into Design Patterns
+
+Автор: Alexander Shvets.
+
+Официальные источники:
+
+[https://refactoring.guru/design-patterns](https://refactoring.guru/design-patterns)
+
+[https://refactoring.guru/ru/design-patterns](https://refactoring.guru/ru/design-patterns)
+
+[https://refactoring.guru/design-patterns/typescript](https://refactoring.guru/design-patterns/typescript)
+
+Изучить:
+
+- Object-Oriented Programming.
+- Object Relationships.
+- Composition.
+- Inheritance.
+- Dependency.
+- Association.
+- Aggregation.
+- SOLID.
+- Design Patterns.
+- UML.
+- Практические примеры реализации.
+
+### Head First Design Patterns
+
+Авторы: Eric Freeman, Elisabeth Robson.
+
+Изучить принципы проектирования, практические сценарии применения паттернов, композицию, слабую связанность и проектирование относительно контрактов.
+
+### Applying UML and Patterns
+
+Автор: Craig Larman.
+
+Изучить:
+
+- General Responsibility Assignment Software Patterns.
+- Object-Oriented Analysis.
+- Object-Oriented Design.
+- Responsibility Assignment.
+- Domain Modeling.
+- UML.
+- Use Cases.
+- Interaction Diagrams.
+
+---
+
+## 5.2. Clean Code и Software Design
+
+### Clean Code
+
+Автор: Robert C. Martin.
+
+Проверить доступные редакции.
+
+Изучить:
+
+- Naming.
+- Functions.
+- Classes.
+- Responsibilities.
+- Comments.
+- Formatting.
+- Error Handling.
+- Side Effects.
+- Boundaries.
+- Testing.
+- Code Readability.
+- Code Maintainability.
+- Technical Debt.
+
+### Clean Architecture
+
+Автор: Robert C. Martin.
+
+Изучить:
+
+- SOLID.
+- Dependency Rule.
+- Component Principles.
+- Architectural Boundaries.
+- Entities.
+- Use Cases.
+- Interface Adapters.
+- Frameworks and Drivers.
+- Business Rules.
+- Dependency Management.
+- Independent Deployability.
+- Independent Testability.
+
+Официальная статья автора:
+
+[https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+
+### A Philosophy of Software Design
+
+Автор: John Ousterhout.
+
+Изучить:
+
+- Software Complexity.
+- Cognitive Load.
+- Deep Modules.
+- Shallow Modules.
+- Information Hiding.
+- Information Leakage.
+- Interface Design.
+- Abstraction.
+- General-Purpose Modules.
+- Complexity Management.
+- Strategic Programming.
+- Tactical Programming.
+
+Особое внимание уделить различиям между подходами John Ousterhout и Robert C. Martin.
+
+Необходимо исследовать, в каких условиях небольшие функции и классы улучшают сопровождаемость, а в каких чрезмерная декомпозиция увеличивает когнитивную нагрузку и сложность взаимодействия компонентов.
+
+### The Pragmatic Programmer
+
+Авторы: Andrew Hunt, David Thomas.
+
+Изучить:
+
+- DRY.
+- Orthogonality.
+- Reversibility.
+- Tracer Bullets.
+- Prototyping.
+- Design by Contract.
+- Automation.
+- Pragmatic Engineering.
+- Technical Debt.
+- Change Management.
+
+### Code Complete
+
+Автор: Steve McConnell.
+
+Изучить инженерные практики конструирования программного обеспечения, defensive programming, проектирование процедур, управление сложностью, качество реализации и проверку корректности.
+
+### Working Effectively with Legacy Code
+
+Автор: Michael Feathers.
+
+Изучить стратегии безопасного изменения существующего кода, выделение зависимостей, seams, characterization tests и повышение тестируемости.
+
+---
+
+## 5.3. Refactoring
+
+### Refactoring: Improving the Design of Existing Code
+
+Автор: Martin Fowler.
+
+Предпочтительно изучать второе издание, содержащее примеры на JavaScript.
+
+Официальный каталог:
+
+[https://refactoring.com/catalog/](https://refactoring.com/catalog/)
+
+Изучить:
+
+- Определение рефакторинга.
+- Behavior Preservation.
+- Code Smells.
+- Safe Transformations.
+- Incremental Refactoring.
+- Refactoring Preconditions.
+- Refactoring Verification.
+- Automated Testing.
+- Technical Debt.
+- Evolution of Software Design.
+
+---
+
+## 5.4. Enterprise Application Architecture
+
+### Patterns of Enterprise Application Architecture
+
+Автор: Martin Fowler.
+
+Официальный каталог:
+
+[https://martinfowler.com/eaaCatalog/](https://martinfowler.com/eaaCatalog/)
+
+Изучить архитектурные паттерны бизнес-приложений, модели бизнес-логики, паттерны доступа к данным, транзакционные границы, интеграционные паттерны и организацию сервисного слоя.
+
+---
+
+## 5.5. Domain-Driven Design
+
+### Domain-Driven Design: Tackling Complexity in the Heart of Software
+
+Автор: Eric Evans.
+
+Изучить стратегическое и тактическое проектирование бизнес-доменов.
+
+Официальный открытый справочник автора:
+
+[https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf)
+
+### Domain-Driven Design Distilled
+
+Автор: Vaughn Vernon.
+
+### Implementing Domain-Driven Design
+
+Автор: Vaughn Vernon.
+
+### Learning Domain-Driven Design
+
+Автор: Vlad Khononov.
+
+Изучить:
+
+- Domain Discovery.
+- Business Domain Analysis.
+- Strategic Design.
+- Tactical Design.
+- Bounded Contexts.
+- Context Mapping.
+- Domain Modeling.
+- Business Invariants.
+- Aggregates.
+- Domain Events.
+- Integration Between Contexts.
+- Architecture Evolution.
+
+---
+
+## 5.6. Software Architecture
+
+### Fundamentals of Software Architecture
+
+Авторы: Mark Richards, Neal Ford.
+
+Изучить архитектурные стили, архитектурные характеристики, декомпозицию, архитектурные решения и компромиссы.
+
+### Software Architecture: The Hard Parts
+
+Авторы: Neal Ford, Mark Richards, Pramod Sadalage, Zhamak Dehghani.
+
+Изучить:
+
+- Architecture Decomposition.
+- Architectural Quantum.
+- Coupling.
+- Distributed Architecture.
+- Data Ownership.
+- Distributed Transactions.
+- Service Granularity.
+- Workflow Orchestration.
+- Workflow Choreography.
+- Trade-off Analysis.
+
+### Designing Software Architectures: A Practical Approach
+
+Авторы: Humberto Cervantes, Rick Kazman.
+
+Изучить практическое применение Attribute-Driven Design и последовательное проектирование архитектуры.
+
+### Building Evolutionary Architectures
+
+Исследовать актуальное издание.
+
+Изучить:
+
+- Evolutionary Architecture.
+- Architectural Fitness Functions.
+- Incremental Change.
+- Architectural Governance.
+- Continuous Architecture.
+- Dependency Management.
+- Automated Architecture Verification.
+
+### Documenting Software Architectures: Views and Beyond
+
+Изучить архитектурные представления, описание структуры системы, взаимодействий, развёртывания и заинтересованных сторон.
+
+---
+
+## 5.7. Data Architecture и Distributed Systems
+
+### Designing Data-Intensive Applications
+
+Автор первого издания: Martin Kleppmann.
+
+Проверить актуальные редакции и авторский состав.
+
+Изучить:
+
+- Data Models.
+- Storage Engines.
+- Indexing.
+- Transactions.
+- Replication.
+- Partitioning.
+- Distributed Systems.
+- Consistency.
+- Consensus.
+- Stream Processing.
+- Batch Processing.
+- Reliability.
+- Scalability.
+- Maintainability.
+
+### Enterprise Integration Patterns
+
+Авторы: Gregor Hohpe, Bobby Woolf.
+
+Официальный каталог:
+
+[https://www.enterpriseintegrationpatterns.com/](https://www.enterpriseintegrationpatterns.com/)
+
+Изучить Messaging Patterns и архитектуру интеграции систем.
+
+---
+
+## 5.8. Reliability и Production Engineering
+
+### Release It!
+
+Автор: Michael Nygard.
+
+Изучить:
+
+- Stability Patterns.
+- Stability Anti-Patterns.
+- Production Failures.
+- Circuit Breaker.
+- Bulkhead.
+- Timeout.
+- Retry.
+- Cascading Failures.
+- Resource Exhaustion.
+- Operational Stability.
+
+### Google Site Reliability Engineering
+
+Официальные открытые книги:
+
+[https://sre.google/books/](https://sre.google/books/)
+
+Изучить:
+
+- Service Level Indicators.
+- Service Level Objectives.
+- Service Level Agreements.
+- Error Budgets.
+- Monitoring.
+- Incident Management.
+- Capacity Planning.
+- Reliability Engineering.
+- Operational Risk.
+- Production Readiness.
+
+---
+
+## 5.9. Computer Science и Algorithms
+
+### Introduction to Algorithms
+
+Авторы: Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein.
+
+Изучить фундаментальные алгоритмы, структуры данных и вычислительную сложность.
+
+### Дополнительные научные первоисточники
+
+Исследовать оригинальные работы:
+
+- David Parnas — On the Criteria To Be Used in Decomposing Systems into Modules.
+- Barbara Liskov и Jeannette Wing — A Behavioral Notion of Subtyping.
+- Bertrand Meyer — Design by Contract.
+- Edsger W. Dijkstra — Separation of Concerns и структурное программирование.
+- Thomas McCabe — A Complexity Measure.
+- Frederick P. Brooks — No Silver Bullet.
+- Melvin Conway — How Do Committees Invent?
+- Eric Brewer и последующие формальные работы по CAP.
+- Leslie Lamport — Time, Clocks, and the Ordering of Events in a Distributed System.
+- Jim Gray — исследования транзакций и надёжности систем.
+
+Проверить библиографические данные, оригинальные публикации и доступность.
+
+---
+
+# 6. Архитектурные методологии и открытые источники
+
+## C4 Model
+
+Автор: Simon Brown.
+
+[https://c4model.com/](https://c4model.com/)
+
+Изучить:
+
+- System Context Diagram.
+- Container Diagram.
+- Component Diagram.
+- Code Diagram.
+- Dynamic Diagram.
+- Deployment Diagram.
+- System Landscape Diagram.
+
+Необходимо использовать C4 как средство визуализации и коммуникации архитектуры, а не ошибочно представлять его как самостоятельную полную методологию проектирования.
+
+## arc42
+
+[https://arc42.org/](https://arc42.org/)
+
+[https://arc42.org/documentation/](https://arc42.org/documentation/)
+
+Изучить:
+
+- Introduction and Goals.
+- Architecture Constraints.
+- Context and Scope.
+- Solution Strategy.
+- Building Block View.
+- Runtime View.
+- Deployment View.
+- Crosscutting Concepts.
+- Architecture Decisions.
+- Quality Requirements.
+- Risks and Technical Debt.
+- Glossary.
+
+## Hexagonal Architecture
+
+Автор: Alistair Cockburn.
+
+[https://alistair.cockburn.us/hexagonal-architecture](https://alistair.cockburn.us/hexagonal-architecture)
+
+Изучить оригинальную концепцию Ports and Adapters.
+
+## Architecture Decision Records
+
+Исследовать оригинальные материалы Michael Nygard и другие признанные подходы к документированию архитектурных решений.
+
+## OWASP
+
+[https://owasp.org/](https://owasp.org/)
+
+[https://asvs.owasp.org/](https://asvs.owasp.org/)
+
+Изучить:
+
+- Application Security Verification Standard.
+- OWASP Top 10.
+- Threat Modeling.
+- Software Security Requirements.
+- Secure Architecture.
+- Authentication.
+- Authorization.
+- Access Control.
+- Secure Development Lifecycle.
+
+## Дополнительные открытые источники
+
+Исследовать:
+
+- NIST Secure Software Development Framework.
+- Microsoft Azure Architecture Center.
+- AWS Well-Architected Framework.
+- Google Cloud Architecture Framework.
+- Google Site Reliability Engineering.
+- OpenTelemetry Documentation.
+- OpenAPI Specification.
+- AsyncAPI Specification.
+- IETF RFC.
+- W3C Standards.
+- WHATWG Standards.
+- Официальную документацию TypeScript, Angular, NestJS, Node.js и PostgreSQL.
+
+Отделять универсальные инженерные концепции от рекомендаций, специфичных для конкретных поставщиков, платформ и фреймворков.
+
+---
+
+# 7. Многоуровневая модель проектирования
+
+Необходимо разработать согласованную модель проектирования, охватывающую следующие уровни.
+
+Представленная классификация является предварительной структурой для синтеза знаний. Она не должна ошибочно представляться как единый официальный стандарт.
+
+## Level 1 — Business and Domain Architecture
+
+Проектирование с точки зрения бизнеса.
+
+Изучить:
+
+- Business Goals.
+- Stakeholders.
+- Business Capabilities.
+- Business Processes.
+- Business Rules.
+- Domain.
+- Subdomains.
+- Core Domain.
+- Supporting Subdomain.
+- Generic Subdomain.
+- Ubiquitous Language.
+- Business Constraints.
+- Domain Discovery.
+- Event Storming.
+- Business Value.
+- Requirements Engineering.
+- Functional Requirements.
+- Non-functional Requirements.
+- Architecturally Significant Requirements.
+
+Определить, какую проблему решает система и какие архитектурные характеристики необходимы для достижения бизнес-целей.
+
+## Level 2 — System Architecture and High-Level Design
+
+Проектирование системы целиком.
+
+Изучить:
+
+- System Boundaries.
+- External Systems.
+- System Context.
+- Applications.
+- Containers.
+- Services.
+- Infrastructure.
+- Communication Channels.
+- Data Storage.
+- Deployment Architecture.
+- Trust Boundaries.
+- Network Architecture.
+- System Integration.
+- Scalability.
+- Reliability.
+- Security.
+- Performance.
+- Operational Constraints.
+- Technology Selection.
+- Architecture Styles.
+- Architecture Trade-offs.
+
+## Level 3 — Modular Architecture
+
+Проектирование модульной структуры приложения.
+
+Изучить:
+
+- Modular Decomposition.
+- Information Hiding.
+- Module Boundaries.
+- Responsibility Assignment.
+- Data Ownership.
+- Public Interfaces.
+- Internal Interfaces.
+- Module Dependencies.
+- Dependency Direction.
+- Dependency Graphs.
+- Circular Dependencies.
+- Coupling.
+- Cohesion.
+- Encapsulation.
+- Bounded Contexts.
+- Module Communication.
+- Synchronous Communication.
+- Asynchronous Communication.
+- Module Lifecycle.
+- Module Isolation.
+- Independent Testability.
+- Independent Evolution.
+- Cross-cutting Concerns.
+- Shared Kernel.
+- Shared Infrastructure.
+- Module Versioning.
+- Contract Compatibility.
+
+Необходимо определить критерии выделения отдельного модуля, критерии объединения модулей, допустимые зависимости и способы предотвращения архитектурной эрозии.
+
+## Level 4 — Component Architecture and Low-Level Design
+
+Проектирование внутренней архитектуры модулей.
+
+Изучить:
+
+- Components.
+- Services.
+- Controllers.
+- Use Cases.
+- Entities.
+- Value Objects.
+- Aggregates.
+- Repositories.
+- Factories.
+- Interfaces.
+- Abstract Classes.
+- Adapters.
+- Ports.
+- Data Transfer Objects.
+- Application Services.
+- Domain Services.
+- Infrastructure Services.
+- Presentation Components.
+- Dependency Injection.
+- Dependency Inversion.
+- Object Collaboration.
+- State Management.
+- State Machines.
+- Error Handling.
+- Transaction Boundaries.
+- Concurrency.
+- Lifecycle Management.
+
+Определить правила распределения ответственности, проектирования контрактов и взаимодействия внутренних компонентов.
+
+## Level 5 — Object-Oriented and Functional Design
+
+Проектирование отдельных программных сущностей.
+
+Изучить:
+
+- Object-Oriented Programming.
+- Functional Programming.
+- Procedural Programming.
+- Declarative Programming.
+- Reactive Programming.
+- SOLID.
+- GRASP.
+- Design Patterns.
+- Design by Contract.
+- Immutability.
+- Pure Functions.
+- Composition.
+- Polymorphism.
+- Encapsulation.
+- Abstraction.
+- Interface Design.
+- Error Modeling.
+- Type Modeling.
+- Separation of Concerns.
+
+## Level 6 — Implementation and Algorithms
+
+Проектирование реализации.
+
+Изучить:
+
+- Algorithms.
+- Data Structures.
+- Time Complexity.
+- Space Complexity.
+- Big O Notation.
+- Memory Management.
+- Resource Management.
+- Concurrency.
+- Parallelism.
+- Asynchronous Execution.
+- Event Loop.
+- Scheduling.
+- Garbage Collection.
+- Profiling.
+- Optimization.
+- Defensive Programming.
+- Input Validation.
+- Error Handling.
+- Testing.
+- Code Readability.
+
+## Level 7 — Runtime Architecture and Operations
+
+Проектирование поведения системы в процессе эксплуатации.
+
+Изучить:
+
+- Runtime Behavior.
+- Deployment.
+- Infrastructure.
+- Configuration Management.
+- Observability.
+- Monitoring.
+- Logging.
+- Distributed Tracing.
+- Metrics.
+- Health Checks.
+- Failure Detection.
+- Recovery.
+- Backup.
+- Disaster Recovery.
+- Incident Management.
+- Capacity Planning.
+- Performance Monitoring.
+- Security Monitoring.
+- Service Level Objectives.
+- Operational Costs.
+- Continuous Delivery.
+- Continuous Deployment.
+
+Runtime Architecture должна рассматриваться не только как последний уровень, но и как сквозное архитектурное представление, влияющее на проектирование всех остальных уровней.
+
+---
+
+# 8. Фундаментальные принципы программирования
+
+## Object-Oriented Programming
+
+Необходимо подробно исследовать:
+
+- Object.
+- Class.
+- Abstraction.
+- Encapsulation.
+- Information Hiding.
+- Inheritance.
+- Polymorphism.
+- Subtyping.
+- Interface.
+- Abstract Class.
+- Composition.
+- Delegation.
+- Association.
+- Aggregation.
+- Dependency.
+- Object Identity.
+- Object State.
+- Object Behavior.
+- Object Lifecycle.
+- Object Collaboration.
+- Static Polymorphism.
+- Dynamic Polymorphism.
+- Structural Typing.
+- Nominal Typing.
+- Generic Programming.
+
+Исследовать преимущества и недостатки наследования и композиции.
+
+Рассмотреть:
+
+- Favor Composition over Inheritance.
+- Program to an Interface, Not an Implementation.
+- Encapsulate What Varies.
+- Tell, Don't Ask.
+- Hollywood Principle.
+- Information Hiding.
+- Behavioral Subtyping.
+
+Необходимо объяснять различия между концепциями, а не объединять их без достаточного основания.
+
+## Functional Programming
+
+Изучить:
+
+- Pure Functions.
+- Referential Transparency.
+- Immutability.
+- Higher-Order Functions.
+- Function Composition.
+- First-Class Functions.
+- Closures.
+- Currying.
+- Partial Application.
+- Recursion.
+- Algebraic Data Types.
+- Discriminated Unions.
+- Pattern Matching.
+- Option Types.
+- Result Types.
+- Functors.
+- Monads.
+- Side Effect Management.
+- Functional Core, Imperative Shell.
+
+Определить, какие задачи целесообразнее решать функциональным подходом, а какие объектно-ориентированным.
+
+Не ограничивать проектирование одной парадигмой.
+
+---
+
+# 9. SOLID
+
+Подробно исследовать каждый принцип.
+
+## Single Responsibility Principle
+
+Исследовать оригинальные формулировки, причины изменения программных компонентов, ответственность перед заинтересованными сторонами, связность обязанностей и риски чрезмерной декомпозиции.
+
+## Open/Closed Principle
+
+Исследовать расширяемость программного обеспечения, механизмы расширения, полиморфизм, композицию, стабильные контракты и стоимость преждевременных абстракций.
+
+## Liskov Substitution Principle
+
+Исследовать поведенческую совместимость подтипов, предусловия, постусловия, инварианты и сохранение контрактов.
+
+## Interface Segregation Principle
+
+Исследовать клиентские интерфейсы, минимизацию ненужных зависимостей, проектирование контрактов и гранулярность интерфейсов.
+
+## Dependency Inversion Principle
+
+Исследовать зависимости высокоуровневой политики и низкоуровневых реализаций, стабильные абстракции и направление зависимостей.
+
+Отдельно объяснить различия между:
+
+- Dependency Inversion.
+- Dependency Injection.
+- Inversion of Control.
+- Service Locator.
+- Dependency Injection Container.
+- Composition Root.
+
+Для каждого принципа необходимо привести корректные и некорректные примеры реализации, ограничения и ситуации, в которых механическое применение принципа приводит к ухудшению архитектуры.
+
+---
+
+# 10. GRASP
+
+General Responsibility Assignment Software Patterns.
+
+Исследовать все девять принципов:
+
+1. Information Expert.
+2. Creator.
+3. Controller.
+4. Low Coupling.
+5. High Cohesion.
+6. Polymorphism.
+7. Pure Fabrication.
+8. Indirection.
+9. Protected Variations.
+
+Определить взаимосвязь GRASP с SOLID, Domain-Driven Design и классическими паттернами проектирования.
+
+Особое внимание уделить распределению ответственности между компонентами.
+
+---
+
+# 11. Общие инженерные принципы
+
+Исследовать:
+
+- Don't Repeat Yourself.
+- Keep It Simple.
+- You Aren't Gonna Need It.
+- Separation of Concerns.
+- Information Hiding.
+- High Cohesion.
+- Low Coupling.
+- Law of Demeter.
+- Principle of Least Astonishment.
+- Principle of Least Knowledge.
+- Principle of Least Privilege.
+- Design by Contract.
+- Fail Fast.
+- Defensive Programming.
+- Orthogonality.
+- Locality of Change.
+- Locality of Reasoning.
+- Explicit Dependencies.
+- Explicit Contracts.
+- Single Source of Truth.
+- Encapsulate What Varies.
+- Favor Composition over Inheritance.
+- Stable Dependencies Principle.
+- Stable Abstractions Principle.
+- Acyclic Dependencies Principle.
+- Common Closure Principle.
+- Common Reuse Principle.
+- Reuse/Release Equivalence Principle.
+- Boy Scout Rule.
+- Progressive Disclosure of Complexity.
+- Make Illegal States Unrepresentable.
+- Avoid Premature Optimization.
+- Avoid Premature Abstraction.
+- Rule of Three.
+- Simple Design.
+
+Проверить происхождение, корректность формулировок и степень признания каждого принципа.
+
+Необходимо объяснить, когда принципы конфликтуют между собой.
+
+Например:
+
+- DRY и независимость модулей.
+- YAGNI и расширяемость.
+- KISS и необходимость архитектурных абстракций.
+- Single Responsibility и когнитивная сложность.
+- Information Hiding и наблюдаемость.
+- Performance и Maintainability.
+- Reusability и Coupling.
+
+---
+
+# 12. Design Patterns
+
+Необходимо исследовать все 23 классических паттерна Gang of Four.
+
+## Creational Patterns
+
+- Factory Method.
+- Abstract Factory.
+- Builder.
+- Prototype.
+- Singleton.
+
+Дополнительно исследовать:
+
+- Simple Factory.
+- Static Factory Method.
+- Object Pool.
+- Dependency Injection.
+- Composition Root.
+
+Чётко различать классический Factory Method и другие подходы к фабричному созданию объектов.
+
+## Structural Patterns
+
+- Adapter.
+- Bridge.
+- Composite.
+- Decorator.
+- Facade.
+- Flyweight.
+- Proxy.
+
+## Behavioral Patterns
+
+- Chain of Responsibility.
+- Command.
+- Interpreter.
+- Iterator.
+- Mediator.
+- Memento.
+- Observer.
+- State.
+- Strategy.
+- Template Method.
+- Visitor.
+
+Дополнительно исследовать:
+
+- Specification.
+- Null Object.
+- Policy.
+- Registry.
+- Extension Object.
+- Pipeline.
+- Interceptor.
+- Middleware.
+- Publish-Subscribe.
+- Reactor.
+- Unit of Work.
+- Другие признанные паттерны, обнаруженные в ходе исследования.
+
+Необходимо классифицировать дополнительные паттерны отдельно от оригинального каталога Gang of Four.
+
+---
+
+# 13. Enterprise Application Patterns
+
+Изучить паттерны из Patterns of Enterprise Application Architecture и других признанных источников.
+
+## Domain Logic Patterns
+
+- Transaction Script.
+- Domain Model.
+- Table Module.
+- Service Layer.
+
+## Data Source Architectural Patterns
+
+- Table Data Gateway.
+- Row Data Gateway.
+- Active Record.
+- Data Mapper.
+
+## Object-Relational Behavioral Patterns
+
+- Unit of Work.
+- Identity Map.
+- Lazy Load.
+
+## Object-Relational Structural Patterns
+
+- Identity Field.
+- Foreign Key Mapping.
+- Association Table Mapping.
+- Dependent Mapping.
+- Embedded Value.
+- Serialized LOB.
+- Single Table Inheritance.
+- Class Table Inheritance.
+- Concrete Table Inheritance.
+- Inheritance Mappers.
+
+## Object-Relational Metadata Mapping Patterns
+
+- Metadata Mapping.
+- Query Object.
+- Repository.
+
+## Web Presentation Patterns
+
+- Model View Controller.
+- Page Controller.
+- Front Controller.
+- Template View.
+- Transform View.
+- Two Step View.
+- Application Controller.
+
+## Distribution Patterns
+
+- Remote Facade.
+- Data Transfer Object.
+
+## Offline Concurrency Patterns
+
+- Optimistic Offline Lock.
+- Pessimistic Offline Lock.
+- Coarse-Grained Lock.
+- Implicit Lock.
+
+## Session State Patterns
+
+- Client Session State.
+- Server Session State.
+- Database Session State.
+
+## Base Patterns
+
+- Gateway.
+- Mapper.
+- Layer Supertype.
+- Separated Interface.
+- Registry.
+- Value Object.
+- Money.
+- Special Case.
+- Plugin.
+- Service Stub.
+- Record Set.
+
+Проверить соответствие классификации оригинальному каталогу.
+
+---
+
+# 14. Domain-Driven Design
+
+## Strategic Design
+
+Исследовать:
+
+- Domain.
+- Subdomain.
+- Core Domain.
+- Supporting Subdomain.
+- Generic Subdomain.
+- Bounded Context.
+- Ubiquitous Language.
+- Context Map.
+- Shared Kernel.
+- Partnership.
+- Customer-Supplier.
+- Conformist.
+- Anti-Corruption Layer.
+- Open Host Service.
+- Published Language.
+- Separate Ways.
+- Big Ball of Mud.
+- Domain Discovery.
+- Event Storming.
+- Domain Modeling.
+- Business Capability Mapping.
+
+## Tactical Design
+
+Исследовать:
+
+- Entity.
+- Value Object.
+- Aggregate.
+- Aggregate Root.
+- Domain Service.
+- Application Service.
+- Repository.
+- Factory.
+- Domain Event.
+- Specification.
+- Business Invariant.
+- Domain Policy.
+- Domain Rule.
+- Domain Exception.
+- Domain Model.
+- Rich Domain Model.
+- Anemic Domain Model.
+- Transaction Boundary.
+- Consistency Boundary.
+- Aggregate Lifecycle.
+
+Необходимо исследовать ситуации, в которых полноценная доменная модель оправдана, и ситуации, в которых Transaction Script или простая модель CRUD являются более подходящим решением.
+
+Domain-Driven Design не должен автоматически приводить к выбору микросервисной архитектуры.
+
+---
+
+# 15. Архитектурные стили и архитектурные паттерны
+
+Исследовать:
+
+- Layered Architecture.
+- N-Tier Architecture.
+- Clean Architecture.
+- Hexagonal Architecture.
+- Ports and Adapters.
+- Onion Architecture.
+- Modular Monolith.
+- Monolithic Architecture.
+- Microservices Architecture.
+- Service-Oriented Architecture.
+- Event-Driven Architecture.
+- Event-Based Architecture.
+- Microkernel Architecture.
+- Plugin Architecture.
+- Pipeline Architecture.
+- Pipes and Filters.
+- Broker Architecture.
+- Client-Server Architecture.
+- Peer-to-Peer Architecture.
+- Serverless Architecture.
+- Space-Based Architecture.
+- Component-Based Architecture.
+- Vertical Slice Architecture.
+- Command Query Responsibility Segregation.
+- Event Sourcing.
+- Model View Controller.
+- Model View Presenter.
+- Model View ViewModel.
+- Backend for Frontend.
+- API Gateway.
+- Strangler Fig Pattern.
+- Anti-Corruption Layer.
+
+Для каждого подхода необходимо исследовать:
+
+- Историю и происхождение.
+- Оригинальные определения.
+- Основную идею.
+- Архитектурную структуру.
+- Направление зависимостей.
+- Характеристики качества.
+- Сценарии применения.
+- Ограничения.
+- Преимущества.
+- Недостатки.
+- Эксплуатационную сложность.
+- Стоимость внедрения.
+- Стоимость сопровождения.
+- Риски.
+- Возможности миграции.
+- Совместимость с другими архитектурными подходами.
+- Противопоказания.
+- Типичные ошибки.
+- Примеры реализации.
+- Способы проверки архитектурных характеристик.
+
+Необходимо различать архитектурные стили, архитектурные паттерны, интеграционные паттерны и паттерны проектирования отдельных компонентов.
+
+---
+
+# 16. Modular Architecture и проектирование границ
+
+Этот раздел является одним из наиболее важных.
+
+Необходимо исследовать принципы декомпозиции программных систем на независимые модули.
+
+Особое внимание уделить оригинальной работе David Parnas по критериям декомпозиции систем.
+
+Изучить:
+
+- Information Hiding.
+- Functional Decomposition.
+- Domain Decomposition.
+- Capability-Based Decomposition.
+- Responsibility-Based Decomposition.
+- Change-Based Decomposition.
+- Data Ownership.
+- Module Granularity.
+- Cohesion.
+- Coupling.
+- Semantic Coupling.
+- Temporal Coupling.
+- Data Coupling.
+- Control Coupling.
+- Afferent Coupling.
+- Efferent Coupling.
+- Structural Coupling.
+- Behavioral Coupling.
+- Cyclic Dependencies.
+- Stable Dependencies.
+- Module Encapsulation.
+- Public API.
+- Internal API.
+- Contract Design.
+- Contract Evolution.
+- Contract Compatibility.
+- Module Isolation.
+- Module Testability.
+- Module Replaceability.
+- Dependency Graph Analysis.
+- Architectural Boundaries.
+- Shared Modules.
+- Shared Libraries.
+- Cross-cutting Concerns.
+
+Необходимо сформировать методологию, позволяющую ответить на вопросы:
+
+- Когда необходимо создавать отдельный модуль?
+- Когда необходимо разделять существующий модуль?
+- Когда необходимо объединять модули?
+- Какие данные должны принадлежать конкретному модулю?
+- Какие зависимости допустимы?
+- Какие зависимости нежелательны?
+- Как определить публичный контракт модуля?
+- Как скрыть внутреннюю реализацию?
+- Как предотвратить проникновение инфраструктурных деталей в бизнес-логику?
+- Как избежать циклических зависимостей?
+- Как организовать взаимодействие модулей?
+- Когда использовать прямые вызовы?
+- Когда использовать события?
+- Когда использовать посредника?
+- Когда использовать синхронную коммуникацию?
+- Когда использовать асинхронную коммуникацию?
+- Когда выделять модуль в отдельный сервис?
+- Когда оставлять его внутри модульного монолита?
+- Как оценивать независимость развития модулей?
+- Как предотвращать архитектурную эрозию?
+- Как обеспечивать обратную совместимость контрактов?
+
+---
+
+# 17. Integration Architecture
+
+Исследовать:
+
+- Application Programming Interfaces.
+- REST.
+- Remote Procedure Call.
+- GraphQL.
+- gRPC.
+- WebSocket.
+- Server-Sent Events.
+- Message Queues.
+- Message Brokers.
+- Event Bus.
+- Publish-Subscribe.
+- Request-Reply.
+- Point-to-Point Messaging.
+- Event Notification.
+- Event-Carried State Transfer.
+- Event Streaming.
+- Message Routing.
+- Message Transformation.
+- Content-Based Router.
+- Message Filter.
+- Message Translator.
+- Message Aggregator.
+- Splitter.
+- Correlation Identifier.
+- Idempotent Receiver.
+- Dead Letter Channel.
+- Guaranteed Delivery.
+- Delivery Semantics.
+- At-Most-Once Delivery.
+- At-Least-Once Delivery.
+- Exactly-Once Processing.
+- Backpressure.
+- Contract Versioning.
+- Schema Evolution.
+- Consumer-Driven Contracts.
+- API Compatibility.
+- API Gateway.
+- Backend for Frontend.
+- Integration Testing.
+
+Отдельно исследовать различия между гарантией доставки сообщения и гарантией однократного выполнения бизнес-операции.
+
+---
+
+# 18. Data Architecture
+
+Исследовать:
+
+- Relational Data Models.
+- Document Data Models.
+- Graph Data Models.
+- Key-Value Storage.
+- Database Normalization.
+- Denormalization.
+- Database Constraints.
+- Referential Integrity.
+- Indexing.
+- Query Planning.
+- Query Optimization.
+- Transactions.
+- Atomicity.
+- Consistency.
+- Isolation.
+- Durability.
+- Transaction Isolation Levels.
+- Dirty Reads.
+- Non-repeatable Reads.
+- Phantom Reads.
+- Lost Updates.
+- Write Skew.
+- Optimistic Concurrency Control.
+- Pessimistic Concurrency Control.
+- Multi-Version Concurrency Control.
+- Locking.
+- Deadlocks.
+- Replication.
+- Partitioning.
+- Sharding.
+- Data Consistency.
+- Strong Consistency.
+- Eventual Consistency.
+- Causal Consistency.
+- Linearizability.
+- Serializability.
+- CAP Theorem.
+- PACELC.
+- BASE.
+- Consensus.
+- Data Ownership.
+- Data Lifecycle.
+- Data Migration.
+- Schema Evolution.
+- Backward-Compatible Migrations.
+- Backup.
+- Restore.
+- Data Retention.
+- Data Privacy.
+- Data Integrity.
+- Multi-tenancy.
+- Tenant Isolation.
+
+Особое внимание уделить корректной интерпретации CAP Theorem и не использовать упрощённые формулировки, искажающие оригинальную теорему.
+
+---
+
+# 19. Distributed Systems Patterns
+
+Исследовать:
+
+- Saga.
+- Transactional Outbox.
+- Transactional Inbox.
+- Idempotency.
+- Deduplication.
+- Distributed Transactions.
+- Two-Phase Commit.
+- Compensating Transactions.
+- Orchestration.
+- Choreography.
+- Circuit Breaker.
+- Bulkhead.
+- Timeout.
+- Retry.
+- Exponential Backoff.
+- Jitter.
+- Rate Limiting.
+- Load Shedding.
+- Backpressure.
+- Health Endpoint Monitoring.
+- Leader Election.
+- Distributed Locking.
+- Lease.
+- Heartbeat.
+- Failover.
+- Replication.
+- Cache-Aside.
+- Read-Through Cache.
+- Write-Through Cache.
+- Write-Behind Cache.
+- Cache Invalidation.
+- Cache Stampede Protection.
+- Materialized View.
+- Event Sourcing.
+- Command Query Responsibility Segregation.
+
+Для каждого паттерна исследовать гарантии, предпосылки, сценарии отказа и ограничения.
+
+---
+
+# 20. Clean Code и управление сложностью
+
+Необходимо исследовать:
+
+- Meaningful Naming.
+- Explicit Intent.
+- Readability.
+- Code Organization.
+- Function Design.
+- Class Design.
+- Interface Design.
+- Parameter Design.
+- Side Effects.
+- Error Handling.
+- Exception Handling.
+- Result Types.
+- Nullability.
+- Type Safety.
+- Comments.
+- Documentation.
+- Code Formatting.
+- Code Consistency.
+- Encapsulation.
+- Abstraction.
+- Information Hiding.
+- Deep Modules.
+- Shallow Modules.
+- Cognitive Load.
+- Cognitive Complexity.
+- Accidental Complexity.
+- Essential Complexity.
+- Locality of Reasoning.
+- Locality of Change.
+- Dependency Management.
+- Code Duplication.
+- Code Reuse.
+- Dead Code.
+- Global Mutable State.
+- Hidden Dependencies.
+- Implicit Behavior.
+- Temporal Coupling.
+- Technical Debt.
+
+Сравнить рекомендации Robert C. Martin, John Ousterhout, Steve McConnell, Martin Fowler и других авторов.
+
+Не вводить произвольные ограничения на количество строк функции, класса или файла без контекстного обоснования.
+
+Размер программной сущности сам по себе не является достаточным доказательством качества или отсутствия качества.
+
+---
+
+# 21. Refactoring и Anti-Patterns
+
+Изучить полный официальный каталог рефакторинга Martin Fowler.
+
+Особое внимание уделить следующим Code Smells:
+
+- Long Method.
+- Large Class.
+- Long Parameter List.
+- Duplicate Code.
+- Primitive Obsession.
+- Feature Envy.
+- Data Clumps.
+- Divergent Change.
+- Shotgun Surgery.
+- Lazy Element.
+- Speculative Generality.
+- Temporary Field.
+- Message Chains.
+- Middle Man.
+- Insider Trading.
+- Alternative Classes with Different Interfaces.
+- Data Class.
+- Refused Bequest.
+- Dead Code.
+- Global Data.
+- Mutable Data.
+- Repeated Switches.
+- Mysterious Name.
+
+Исследовать распространённые Anti-Patterns:
+
+- God Object.
+- God Class.
+- Big Ball of Mud.
+- Spaghetti Code.
+- Golden Hammer.
+- Lava Flow.
+- Copy-Paste Programming.
+- Shotgun Surgery.
+- Premature Abstraction.
+- Premature Optimization.
+- Overengineering.
+- Underengineering.
+- Circular Dependencies.
+- Shared Mutable State.
+- Leaky Abstraction.
+- Distributed Monolith.
+- Chatty Services.
+- Shared Database Coupling.
+- Accidental Complexity.
+- Vendor Lock-in.
+- Cargo Cult Programming.
+- Abstraction Inversion.
+- Architecture Erosion.
+- Architecture Drift.
+
+Необходимо отличать формально описанные паттерны и антипаттерны от неформальных инженерных терминов.
+
+Для каждого определить признаки, причины, последствия, методы диагностики и возможные стратегии устранения.
+
+---
+
+# 22. Quality Attributes
+
+Использовать ISO/IEC 25010:2023 как одну из основных моделей качества программного продукта.
+
+Исследовать все девять основных характеристик и их официальные подхарактеристики.
+
+## Functional Suitability
+
+Функциональная пригодность.
+
+## Performance Efficiency
+
+Эффективность производительности.
+
+## Compatibility
+
+Совместимость.
+
+## Interaction Capability
+
+Возможности взаимодействия.
+
+## Reliability
+
+Надёжность.
+
+## Security
+
+Информационная безопасность.
+
+## Maintainability
+
+Сопровождаемость.
+
+## Flexibility
+
+Гибкость.
+
+## Safety
+
+Безопасность эксплуатации.
+
+Дополнительно исследовать архитектурно значимые характеристики, используемые в литературе Software Engineering Institute и других признанных источниках:
+
+- Availability.
+- Modifiability.
+- Scalability.
+- Extensibility.
+- Testability.
+- Deployability.
+- Observability.
+- Recoverability.
+- Interoperability.
+- Portability.
+- Resilience.
+- Usability.
+- Accessibility.
+- Operability.
+- Sustainability.
+- Cost Efficiency.
+
+Необходимо корректно различать официальную классификацию ISO и дополнительные инженерные характеристики.
+
+Для каждой характеристики определить:
+
+- Определение.
+- Первоисточник.
+- Значение для архитектуры.
+- Архитектурные тактики.
+- Способы измерения.
+- Метрики.
+- Методы проверки.
+- Quality Attribute Scenarios.
+- Компромиссы.
+- Типичные ошибки.
+- Примеры требований.
+- Примеры реализации.
+
+---
+
+# 23. Quality Attribute Scenarios
+
+Исследовать методологию Software Engineering Institute.
+
+Каждый сценарий качества должен содержать:
+
+- Source of Stimulus.
+- Stimulus.
+- Artifact.
+- Environment.
+- Response.
+- Response Measure.
+
+Необходимо преобразовывать абстрактные требования в проверяемые сценарии.
+
+Например, требование «система должна быть быстрой» необходимо заменить конкретным сценарием, содержащим характер нагрузки, условия выполнения, ожидаемую реакцию и измеримый критерий.
+
+Примеры критериев:
+
+- API Latency.
+- Throughput.
+- CPU Usage.
+- Memory Usage.
+- Database Query Time.
+- Error Rate.
+- Recovery Time.
+- Recovery Point.
+- Change Impact.
+- Deployment Time.
+- Test Execution Time.
+- Contract Compatibility.
+- Security Verification.
+- Dependency Constraints.
+
+Не использовать произвольные числовые значения как универсальные нормативы.
+
+Числовые критерии должны определяться требованиями конкретного проекта, характеристиками среды, бюджетом и результатами измерений.
+
+---
+
+# 24. Performance Engineering
+
+Исследовать производительность на всех архитектурных уровнях.
+
+## Computer Science
+
+- Algorithmic Complexity.
+- Time Complexity.
+- Space Complexity.
+- Data Structures.
+- Computational Complexity.
+- Memory Allocation.
+- Cache Locality.
+
+## Application Performance
+
+- Profiling.
+- Benchmarking.
+- Microbenchmarking.
+- Load Testing.
+- Stress Testing.
+- Endurance Testing.
+- Latency.
+- Throughput.
+- Percentiles.
+- Tail Latency.
+- Resource Utilization.
+- CPU Bottlenecks.
+- Memory Bottlenecks.
+- Input/Output Bottlenecks.
+- Network Bottlenecks.
+- Database Bottlenecks.
+- Connection Pooling.
+- Batching.
+- Caching.
+- Lazy Loading.
+- Eager Loading.
+- Concurrency.
+- Parallelism.
+- Asynchronous Execution.
+- Backpressure.
+- Queueing.
+- Little's Law.
+- Amdahl's Law.
+
+## Frontend Performance
+
+- Core Web Vitals.
+- Largest Contentful Paint.
+- Interaction to Next Paint.
+- Cumulative Layout Shift.
+- Rendering Performance.
+- Main Thread Blocking.
+- JavaScript Execution.
+- Bundle Size.
+- Tree Shaking.
+- Code Splitting.
+- Lazy Loading.
+- Resource Loading.
+- Browser Caching.
+- Memory Leaks.
+- Virtual Scrolling.
+- Change Detection.
+- Server-Side Rendering.
+- Hydration.
+- Prerendering.
+- Web Workers.
+- Network Waterfalls.
+
+## Backend Performance
+
+- Request Processing.
+- Event Loop.
+- Worker Threads.
+- Process Management.
+- Connection Pools.
+- Database Queries.
+- Query Plans.
+- N+1 Queries.
+- Serialization.
+- Deserialization.
+- Background Jobs.
+- Message Processing.
+- Horizontal Scaling.
+- Vertical Scaling.
+- Resource Limits.
+
+Производительность должна исследоваться экспериментально.
+
+Необходимо различать:
+
+- Теоретическую сложность.
+- Ожидаемую производительность.
+- Измеренную производительность.
+- Производительность в контролируемом эксперименте.
+- Производительность в production-среде.
+
+Не рекомендовать оптимизацию без понимания её цели и стоимости.
+
+---
+
+# 25. Scalability
+
+Исследовать:
+
+- Horizontal Scaling.
+- Vertical Scaling.
+- Stateless Services.
+- Stateful Services.
+- Load Balancing.
+- Data Partitioning.
+- Sharding.
+- Replication.
+- Read Replicas.
+- Distributed Caching.
+- Queue-Based Load Leveling.
+- Asynchronous Processing.
+- Capacity Planning.
+- Autoscaling.
+- Resource Isolation.
+- Multi-tenancy.
+- Tenant-Level Resource Limits.
+- Bottleneck Analysis.
+- Scaling Limits.
+- Coordination Costs.
+- Distributed System Overhead.
+
+Необходимо объяснить различия между производительностью и масштабируемостью.
+
+---
+
+# 26. Reliability Engineering
+
+Исследовать:
+
+- Reliability.
+- Availability.
+- Resilience.
+- Fault Tolerance.
+- Fault Isolation.
+- Failure Modes.
+- Failure Propagation.
+- Cascading Failures.
+- Graceful Degradation.
+- Redundancy.
+- Failover.
+- Recovery.
+- Disaster Recovery.
+- Backup.
+- Restore.
+- Recovery Time Objective.
+- Recovery Point Objective.
+- Mean Time Between Failures.
+- Mean Time To Recovery.
+- Service Level Indicators.
+- Service Level Objectives.
+- Service Level Agreements.
+- Error Budgets.
+- Chaos Engineering.
+- Fault Injection.
+- Failure Mode and Effects Analysis.
+- Incident Management.
+- Postmortem Analysis.
+
+Необходимо проектировать не только успешные сценарии выполнения, но и поведение системы при отказах.
+
+---
+
+# 27. Security Architecture
+
+Исследовать:
+
+- Security by Design.
+- Privacy by Design.
+- Threat Modeling.
+- STRIDE.
+- Attack Surface.
+- Trust Boundaries.
+- Defense in Depth.
+- Zero Trust.
+- Principle of Least Privilege.
+- Secure Defaults.
+- Fail-Safe Defaults.
+- Authentication.
+- Authorization.
+- Identity and Access Management.
+- Role-Based Access Control.
+- Attribute-Based Access Control.
+- Relationship-Based Access Control.
+- Policy-Based Access Control.
+- Access Tokens.
+- Session Management.
+- OAuth.
+- OpenID Connect.
+- Secrets Management.
+- Encryption.
+- Cryptographic Key Management.
+- Input Validation.
+- Output Encoding.
+- Injection Prevention.
+- Cross-Site Scripting.
+- Cross-Site Request Forgery.
+- Server-Side Request Forgery.
+- Access Control Vulnerabilities.
+- Tenant Isolation.
+- Audit Logging.
+- Supply Chain Security.
+- Dependency Security.
+- Secure Configuration.
+- Secure Software Development Lifecycle.
+- Software Bill of Materials.
+- Vulnerability Management.
+
+Использовать OWASP ASVS, NIST и другие проверенные источники.
+
+Для каждого существенного архитектурного компонента определять границы доверия, угрозы, необходимые защитные механизмы и способы проверки.
+
+---
+
+# 28. Testing and Verification
+
+Исследовать:
+
+- Unit Testing.
+- Integration Testing.
+- Component Testing.
+- Contract Testing.
+- Consumer-Driven Contract Testing.
+- End-to-End Testing.
+- Acceptance Testing.
+- System Testing.
+- Regression Testing.
+- Smoke Testing.
+- Property-Based Testing.
+- Mutation Testing.
+- Fuzz Testing.
+- Performance Testing.
+- Security Testing.
+- Load Testing.
+- Stress Testing.
+- Chaos Testing.
+- Architecture Testing.
+- Characterization Testing.
+- Test-Driven Development.
+- Behavior-Driven Development.
+- Acceptance Test-Driven Development.
+- Test Doubles.
+- Mock.
+- Stub.
+- Fake.
+- Spy.
+- Dummy.
+- Test Isolation.
+- Test Determinism.
+- Test Coverage.
+- Branch Coverage.
+- Mutation Score.
+- Formal Verification.
+- Design by Contract.
+- Invariant Testing.
+
+Исследовать преимущества и ограничения различных стратегий тестирования.
+
+Не считать процент покрытия кода тестами достаточным показателем корректности системы.
+
+---
+
+# 29. Software Metrics
+
+Исследовать метрики качества кода и архитектуры.
+
+## Code Metrics
+
+- Lines of Code.
+- Cyclomatic Complexity.
+- Cognitive Complexity.
+- Halstead Metrics.
+- Maintainability Index.
+- Code Duplication.
+- Code Churn.
+- Code Coverage.
+- Branch Coverage.
+- Mutation Score.
+- Defect Density.
+
+## Object-Oriented Metrics
+
+- Weighted Methods per Class.
+- Depth of Inheritance Tree.
+- Number of Children.
+- Coupling Between Objects.
+- Response for a Class.
+- Lack of Cohesion in Methods.
+
+## Architecture Metrics
+
+- Afferent Coupling.
+- Efferent Coupling.
+- Instability.
+- Abstractness.
+- Distance from the Main Sequence.
+- Dependency Cycles.
+- Dependency Depth.
+- Module Coupling.
+- Module Cohesion.
+- Change Coupling.
+- Architectural Violations.
+- Change Impact.
+
+## Runtime Metrics
+
+- Latency.
+- Throughput.
+- Error Rate.
+- CPU Usage.
+- Memory Usage.
+- Disk Usage.
+- Network Usage.
+- Queue Depth.
+- Database Connection Usage.
+- Garbage Collection.
+- Event Loop Lag.
+- Saturation.
+- Availability.
+
+## Engineering Delivery Metrics
+
+Исследовать официальные актуальные материалы DORA и другие признанные исследования эффективности инженерных процессов.
+
+Необходимо определить для каждой метрики:
+
+- Что она измеряет.
+- Как рассчитывается.
+- Какие данные необходимы.
+- Что она не измеряет.
+- Какие существуют ограничения.
+- Как метрика может быть неправильно интерпретирована.
+- Какие существуют риски оптимизации метрики вместо реального результата.
+
+---
+
+# 30. Architecture Evaluation
+
+Необходимо разработать методологию оценки архитектуры.
+
+Использовать:
+
+- Architecture Tradeoff Analysis Method.
+- Attribute-Driven Design.
+- Quality Attribute Scenarios.
+- Architecture Reviews.
+- Architecture Decision Records.
+- Architecture Fitness Functions.
+- Risk Analysis.
+- Cost-Benefit Analysis.
+- Proof of Concept.
+- Technical Spikes.
+- Benchmarking.
+- Prototyping.
+- Automated Architecture Tests.
+
+Для каждого существенного архитектурного решения необходимо определить:
+
+- Контекст.
+- Проблему.
+- Требования.
+- Ограничения.
+- Заинтересованные стороны.
+- Архитектурные драйверы.
+- Возможные альтернативы.
+- Характеристики качества.
+- Преимущества.
+- Недостатки.
+- Риски.
+- Стоимость реализации.
+- Стоимость сопровождения.
+- Обратимость решения.
+- Возможность миграции.
+- Экспериментальные данные.
+- Выбранное решение.
+- Обоснование выбора.
+- Критерии успешности.
+- Условия пересмотра решения.
+
+---
+
+# 31. Architecture Trade-offs
+
+Необходимо сформировать отдельную базу архитектурных компромиссов.
+
+Исследовать конфликты между:
+
+- Performance and Maintainability.
+- Performance and Security.
+- Performance and Consistency.
+- Availability and Consistency.
+- Scalability and Simplicity.
+- Flexibility and Complexity.
+- Reusability and Coupling.
+- Abstraction and Cognitive Load.
+- Modularity and Communication Overhead.
+- Reliability and Cost.
+- Security and Usability.
+- Development Speed and Technical Debt.
+- Independence and Duplication.
+- Normalization and Query Performance.
+- Synchronization and Responsiveness.
+- Consistency and Distribution.
+- Generalization and Specialization.
+- Compile-Time Safety and Implementation Complexity.
+
+Необходимо объяснять, что улучшение одной характеристики может приводить к ухудшению другой.
+
+Архитектурные решения должны оцениваться относительно требований конкретного проекта.
+
+---
+
+# 32. Architecture Documentation
+
+Разработать методологию документирования архитектуры.
+
+Использовать:
+
+- C4 Model.
+- arc42.
+- Unified Modeling Language.
+- Architecture Decision Records.
+- ISO/IEC/IEEE 42010.
+
+Необходимо поддерживать:
+
+- System Context Diagrams.
+- Container Diagrams.
+- Component Diagrams.
+- Code Diagrams.
+- Deployment Diagrams.
+- Sequence Diagrams.
+- Activity Diagrams.
+- State Machine Diagrams.
+- Class Diagrams.
+- Entity Relationship Diagrams.
+- Data Flow Diagrams.
+- Dependency Graphs.
+- Domain Context Maps.
+- Runtime Views.
+- Failure Scenario Diagrams.
+- Trust Boundary Diagrams.
+
+Использовать Mermaid, PlantUML или другие подходящие форматы диаграмм как код.
+
+Не создавать документацию ради документации.
+
+Объём документации должен соответствовать сложности, рискам и стоимости архитектурных решений.
+
+---
+
+# 33. Evolutionary Architecture
+
+Исследовать:
+
+- Evolutionary Architecture.
+- Incremental Architecture.
+- Continuous Architecture.
+- Architectural Fitness Functions.
+- Architecture Governance.
+- Architectural Drift.
+- Architecture Erosion.
+- Technical Debt.
+- Refactoring.
+- Strangler Fig Pattern.
+- Incremental Migration.
+- Backward Compatibility.
+- Forward Compatibility.
+- Database Migration.
+- Contract Evolution.
+- Feature Flags.
+- Parallel Change.
+- Expand and Contract.
+- Deprecation.
+- Semantic Versioning.
+- Dependency Evolution.
+
+Необходимо разработать подход, при котором архитектура может развиваться вместе с изменением бизнес-требований.
+
+Необходимо избегать как чрезмерного предварительного проектирования, так и отсутствия архитектурного планирования.
+
+---
+
+# 34. DevOps and Infrastructure
+
+Исследовать:
+
+- Continuous Integration.
+- Continuous Delivery.
+- Continuous Deployment.
+- Infrastructure as Code.
+- Configuration as Code.
+- Immutable Infrastructure.
+- Containers.
+- Container Orchestration.
+- Environment Management.
+- Development Environments.
+- Testing Environments.
+- Staging Environments.
+- Production Environments.
+- Build Pipelines.
+- Deployment Pipelines.
+- Blue-Green Deployment.
+- Canary Deployment.
+- Rolling Deployment.
+- Rollback.
+- Database Migration.
+- Secret Management.
+- Artifact Management.
+- Dependency Management.
+- Software Supply Chain.
+- Release Management.
+- Deployment Verification.
+
+---
+
+# 35. Observability and Operations
+
+Исследовать:
+
+- Structured Logging.
+- Application Metrics.
+- Distributed Tracing.
+- Correlation Identifiers.
+- OpenTelemetry.
+- Health Checks.
+- Readiness Checks.
+- Liveness Checks.
+- Alerting.
+- Dashboards.
+- Error Tracking.
+- Runtime Diagnostics.
+- Production Profiling.
+- Service Level Indicators.
+- Service Level Objectives.
+- Error Budgets.
+- Incident Response.
+- Root Cause Analysis.
+- Postmortems.
+- Operational Readiness.
+- Runbooks.
+
+Необходимо проектировать наблюдаемость одновременно с архитектурой приложения, а не добавлять её исключительно после возникновения production-проблем.
+
+---
+
+# 36. Engineering Economics
+
+Исследовать экономические аспекты архитектурных решений.
+
+- Total Cost of Ownership.
+- Development Cost.
+- Maintenance Cost.
+- Infrastructure Cost.
+- Operational Cost.
+- Migration Cost.
+- Cost of Change.
+- Cost of Delay.
+- Opportunity Cost.
+- Technical Debt.
+- Risk Exposure.
+- Reversibility.
+- Vendor Lock-in.
+- Build versus Buy.
+- Complexity Cost.
+- Cognitive Load.
+- Team Capacity.
+- Organizational Constraints.
+- Conway's Law.
+
+Архитектурное решение должно учитывать не только технические преимущества, но и экономическую целесообразность.
+
+---
+
+# 37. Методология проектирования программной системы
+
+Необходимо разработать универсальный, адаптируемый к сложности проекта процесс проектирования.
+
+## Stage 1 — Discovery
+
+Определить:
+
+- Бизнес-проблему.
+- Бизнес-цели.
+- Пользователей.
+- Заинтересованные стороны.
+- Основные сценарии использования.
+- Ограничения.
+- Существующие системы.
+- Интеграции.
+- Риски.
+- Требования.
+- Неопределённости.
+
+## Stage 2 — Architecture Drivers
+
+Определить:
+
+- Functional Requirements.
+- Quality Attributes.
+- Architecturally Significant Requirements.
+- Technical Constraints.
+- Business Constraints.
+- Regulatory Constraints.
+- Budget Constraints.
+- Operational Constraints.
+
+## Stage 3 — Domain Analysis
+
+Определить:
+
+- Domains.
+- Subdomains.
+- Business Capabilities.
+- Bounded Contexts.
+- Business Rules.
+- Business Invariants.
+- Data Ownership.
+- Ubiquitous Language.
+
+## Stage 4 — High-Level Design
+
+Определить:
+
+- System Context.
+- System Boundaries.
+- Applications.
+- Containers.
+- Services.
+- Infrastructure.
+- Data Stores.
+- Integration Architecture.
+- Communication Protocols.
+- Deployment Model.
+- Security Boundaries.
+- Architecture Style.
+
+## Stage 5 — Modular Design
+
+Определить:
+
+- Module Boundaries.
+- Responsibilities.
+- Public Contracts.
+- Data Ownership.
+- Dependency Direction.
+- Allowed Dependencies.
+- Forbidden Dependencies.
+- Communication Model.
+- Module Lifecycle.
+- Module Isolation.
+
+## Stage 6 — Low-Level Design
+
+Определить:
+
+- Internal Components.
+- Interfaces.
+- Classes.
+- Functions.
+- Entities.
+- Value Objects.
+- Aggregates.
+- Use Cases.
+- Repositories.
+- Adapters.
+- Services.
+- Factories.
+- State Machines.
+- Algorithms.
+- Transaction Boundaries.
+- Error Handling.
+- Concurrency Model.
+
+## Stage 7 — Architecture Alternatives
+
+Определить возможные варианты решения.
+
+Сравнить альтернативы по характеристикам качества, рискам, сложности, стоимости, обратимости и требованиям.
+
+## Stage 8 — Validation
+
+Проверить существенные архитектурные гипотезы с помощью:
+
+- Proof of Concept.
+- Prototype.
+- Benchmark.
+- Load Test.
+- Security Analysis.
+- Threat Modeling.
+- Architecture Review.
+- Dependency Analysis.
+- Quality Attribute Scenarios.
+- Automated Tests.
+
+## Stage 9 — Decision
+
+Зафиксировать существенные решения в Architecture Decision Records.
+
+## Stage 10 — Implementation
+
+Реализовать систему с соблюдением утверждённых архитектурных границ и контрактов.
+
+## Stage 11 — Verification
+
+Проверить соответствие реализации архитектурным требованиям.
+
+## Stage 12 — Evolution
+
+Отслеживать изменение требований, характеристик качества, архитектурных рисков и технического долга.
+
+Процесс не должен быть жёстким линейным Waterfall. Он должен поддерживать итеративное и эволюционное проектирование.
+
+---
+
+# 38. Module Design Specification
+
+Необходимо разработать универсальный шаблон проектирования отдельного программного модуля.
+
+Шаблон должен содержать следующие разделы.
+
+## Identification
+
+- Module Name.
+- Module Identifier.
+- Version.
+- Status.
+- Owner.
+- Related Domain.
+- Related Bounded Context.
+
+## Purpose
+
+- Назначение модуля.
+- Решаемая проблема.
+- Бизнес-ценность.
+
+## Scope
+
+- Responsibilities.
+- Non-responsibilities.
+- Functional Boundaries.
+- Explicitly Excluded Functionality.
+
+## Requirements
+
+- Functional Requirements.
+- Non-functional Requirements.
+- Quality Attributes.
+- Constraints.
+- Assumptions.
+
+## Public Contract
+
+- Public Interfaces.
+- Public Methods.
+- Commands.
+- Queries.
+- Events.
+- Input Models.
+- Output Models.
+- Error Contracts.
+- Preconditions.
+- Postconditions.
+- Invariants.
+- Compatibility Requirements.
+
+## Dependencies
+
+- Incoming Dependencies.
+- Outgoing Dependencies.
+- Allowed Dependencies.
+- Forbidden Dependencies.
+- External Dependencies.
+- Dependency Direction.
+- Dependency Lifecycle.
+
+## Data Ownership
+
+- Owned Data.
+- Shared Data.
+- External Data.
+- Data Access Rules.
+- Data Lifecycle.
+- Data Consistency.
+- Transaction Boundaries.
+
+## Domain Model
+
+- Entities.
+- Value Objects.
+- Aggregates.
+- Aggregate Roots.
+- Domain Services.
+- Domain Events.
+- Business Rules.
+- Business Invariants.
+- Domain Policies.
+
+## Internal Architecture
+
+- Components.
+- Layers.
+- Services.
+- Interfaces.
+- Classes.
+- Functions.
+- Repositories.
+- Factories.
+- Adapters.
+- State Management.
+- Design Patterns.
+- Responsibility Assignment.
+
+## Runtime Behavior
+
+- Main Execution Flows.
+- Sequence Diagrams.
+- State Transitions.
+- Lifecycle.
+- Synchronous Operations.
+- Asynchronous Operations.
+- Background Processing.
+- Concurrency.
+- Error Propagation.
+- Failure Scenarios.
+
+## Integration
+
+- Internal Integrations.
+- External Integrations.
+- Communication Protocols.
+- Event Contracts.
+- API Contracts.
+- Versioning.
+- Compatibility.
+
+## Security
+
+- Authentication.
+- Authorization.
+- Trust Boundaries.
+- Threat Model.
+- Input Validation.
+- Data Protection.
+- Audit Requirements.
+
+## Performance
+
+- Expected Workload.
+- Latency Requirements.
+- Throughput Requirements.
+- Resource Constraints.
+- Bottlenecks.
+- Caching.
+- Optimization Strategy.
+- Benchmarking Strategy.
+
+## Reliability
+
+- Failure Modes.
+- Timeout Policy.
+- Retry Policy.
+- Idempotency.
+- Recovery.
+- Consistency Guarantees.
+- Graceful Degradation.
+
+## Testing
+
+- Unit Tests.
+- Integration Tests.
+- Contract Tests.
+- Architecture Tests.
+- Security Tests.
+- Performance Tests.
+- Acceptance Criteria.
+
+## Observability
+
+- Logs.
+- Metrics.
+- Traces.
+- Health Checks.
+- Alerts.
+- Diagnostic Context.
+
+## Extensibility
+
+- Expected Changes.
+- Extension Points.
+- Stable Contracts.
+- Replaceable Implementations.
+- Migration Strategy.
+- Deprecation Strategy.
+
+## Architecture Decisions
+
+- Alternatives.
+- Trade-offs.
+- Selected Approach.
+- Rationale.
+- Risks.
+- Conditions for Reconsideration.
+
+## Verification
+
+- Acceptance Criteria.
+- Quality Attribute Scenarios.
+- Architecture Fitness Functions.
+- Dependency Rules.
+- Definition of Done.
+
+Шаблон должен поддерживать различные уровни детализации: Lightweight, Standard и Comprehensive.
+
+Для простого модуля CRUD не должно требоваться заполнение всех разделов, если они не имеют практического значения.
+
+---
+
+# 39. Научно обоснованный инженерный подход
+
+Необходимо разработать процесс принятия решений, основанный на проверяемых требованиях, анализе альтернатив и экспериментальной проверке.
+
+Использовать следующую последовательность:
+
+1. Определение проблемы.
+2. Определение требований.
+3. Определение измеримых характеристик качества.
+4. Формирование архитектурных гипотез.
+5. Определение альтернативных решений.
+6. Анализ компромиссов.
+7. Определение рисков.
+8. Создание прототипа при необходимости.
+9. Экспериментальная проверка.
+10. Измерение результатов.
+11. Анализ результатов.
+12. Выбор решения.
+13. Документирование обоснования.
+14. Реализация.
+15. Автоматизированная проверка.
+16. Наблюдение в процессе эксплуатации.
+17. Пересмотр решения при изменении исходных условий.
+
+Необходимо различать эмпирически подтверждённые результаты, теоретические модели, профессиональный консенсус и субъективные рекомендации.
+
+Не использовать термин Best Practice без объяснения контекста, в котором соответствующая практика считается эффективной.
+
+---
+
+# 40. Универсальный формат описания инженерных концепций
+
+Каждая концепция, принцип, паттерн, методология или архитектурный подход должны быть представлены в отдельном структурированном документе.
+
+Использовать следующий формат.
+
+## Metadata
+
+- Identifier.
+- Name.
+- Alternative Names.
+- Category.
+- Subcategory.
+- Architecture Level.
+- Status.
+- Source Classification.
+- Primary Sources.
+- Secondary Sources.
+- Related Concepts.
+- Last Verified Date.
+
+## Definition
+
+Точное определение концепции с указанием источника.
+
+## Origin
+
+История происхождения и оригинальные авторы.
+
+## Problem
+
+Какую проблему решает концепция.
+
+## Context
+
+В каких условиях возникает проблема.
+
+## Forces
+
+Какие требования, ограничения и противоречия влияют на решение.
+
+## Solution
+
+Основной механизм решения.
+
+## Structure
+
+Структура компонентов и зависимостей.
+
+## Participants
+
+Участники взаимодействия и их ответственность.
+
+## Behavior
+
+Динамическое поведение.
+
+## Applicability
+
+Условия применимости.
+
+## Non-applicability
+
+Условия, в которых применение нецелесообразно.
+
+## Preconditions
+
+Предпосылки применения.
+
+## Guarantees
+
+Какие свойства действительно обеспечивает решение.
+
+## Limitations
+
+Какие свойства решение не гарантирует.
+
+## Benefits
+
+Преимущества.
+
+## Drawbacks
+
+Недостатки.
+
+## Trade-offs
+
+Компромиссы.
+
+## Quality Attribute Impact
+
+Влияние на характеристики качества.
+
+## Implementation
+
+Практическая реализация.
+
+## TypeScript Example
+
+Самостоятельно разработанный пример на TypeScript.
+
+## Incorrect Example
+
+Пример неправильной реализации или неоправданного применения.
+
+## Alternatives
+
+Альтернативные решения.
+
+## Related Patterns
+
+Связанные паттерны.
+
+## Anti-patterns
+
+Связанные антипаттерны.
+
+## Testing
+
+Способы проверки корректности.
+
+## Metrics
+
+Метрики, позволяющие оценить результат.
+
+## Architecture Fitness Functions
+
+Автоматизированные проверки, если применимо.
+
+## Practical Recommendations
+
+Контекстные рекомендации.
+
+## References
+
+Проверенные источники.
+
+Необходимо адаптировать этот формат к типу концепции. Не заполнять неприменимые разделы искусственным содержанием.
+
+---
+
+# 41. Практическая технологическая ориентация
+
+База знаний должна оставаться технологически нейтральной на уровне фундаментальных принципов.
+
+При этом практические примеры преимущественно необходимо реализовывать с использованием:
+
+- TypeScript.
+- JavaScript.
+- Angular.
+- NestJS.
+- Node.js.
+- PostgreSQL.
+- Prisma.
+- Redis.
+- REST.
+- GraphQL.
+- Docker.
+
+Использовать современный TypeScript со строгой типизацией.
+
+Необходимо учитывать особенности TypeScript:
+
+- Structural Typing.
+- Type Erasure.
+- Runtime Validation.
+- Interfaces.
+- Abstract Classes.
+- Generics.
+- Discriminated Unions.
+- Branded Types.
+- Type Guards.
+- Utility Types.
+- Immutability.
+- Error Modeling.
+- Dependency Injection Tokens.
+- Compile-Time Contracts.
+- Runtime Contracts.
+
+Необходимо различать гарантии системы типов и гарантии поведения во время исполнения.
+
+---
+
+# 42. Frontend Architecture
+
+Разработать отдельный раздел архитектуры клиентских приложений.
+
+Исследовать:
+
+- Feature-Based Architecture.
+- Component-Based Architecture.
+- Modular Frontend.
+- Feature Boundaries.
+- UI Components.
+- Presentation Logic.
+- Application Logic.
+- Domain Logic.
+- State Management.
+- Local State.
+- Shared State.
+- Server State.
+- Derived State.
+- Reactive Programming.
+- Unidirectional Data Flow.
+- Component Composition.
+- Container and Presentation Components.
+- Facade.
+- Routing.
+- Lazy Loading.
+- Dependency Injection.
+- Error Boundaries.
+- Form Architecture.
+- Validation.
+- Accessibility.
+- Internationalization.
+- Design Systems.
+- Component Libraries.
+- Microfrontends.
+- Frontend Security.
+- Frontend Performance.
+- Frontend Testing.
+
+Для Angular дополнительно исследовать:
+
+- Standalone Components.
+- Dependency Injection.
+- Hierarchical Injectors.
+- Signals.
+- Computed Signals.
+- Effects.
+- RxJS.
+- Observable Streams.
+- Signal and Observable Interoperability.
+- NgRx.
+- Router.
+- Route-Level Providers.
+- Feature Isolation.
+- Change Detection.
+- OnPush.
+- Server-Side Rendering.
+- Hydration.
+- Angular Security.
+- Angular Testing.
+
+Использовать официальную документацию Angular и проверять актуальность рекомендаций.
+
+Не переносить механически backend-архитектурные подходы на frontend без анализа применимости.
+
+---
+
+# 43. Backend Architecture
+
+Разработать отдельный раздел архитектуры серверных приложений.
+
+Исследовать:
+
+- Modular Backend.
+- API Architecture.
+- Application Layer.
+- Domain Layer.
+- Infrastructure Layer.
+- Presentation Layer.
+- Controllers.
+- Use Cases.
+- Services.
+- Repositories.
+- Ports.
+- Adapters.
+- Dependency Injection.
+- Composition Root.
+- Transaction Management.
+- Background Jobs.
+- Event Processing.
+- Authentication.
+- Authorization.
+- Validation.
+- Error Handling.
+- Configuration.
+- Observability.
+- Scalability.
+- Reliability.
+- Security.
+
+Для NestJS дополнительно исследовать:
+
+- Modules.
+- Providers.
+- Controllers.
+- Custom Providers.
+- Injection Tokens.
+- Dependency Injection.
+- Provider Scopes.
+- Dynamic Modules.
+- Guards.
+- Interceptors.
+- Pipes.
+- Exception Filters.
+- Middleware.
+- Lifecycle Hooks.
+- Testing Modules.
+- Event Integration.
+- Microservice Transport.
+- Circular Dependencies.
+- Module Encapsulation.
+
+Отдельно исследовать соответствие NestJS Modules архитектурным модулям, бизнес-доменам и Bounded Contexts.
+
+Не считать их автоматически эквивалентными.
+
+---
+
+# 44. Full-Stack Architecture
+
+Исследовать взаимодействие frontend, backend и инфраструктуры.
+
+- API Contracts.
+- Shared Types.
+- Contract Generation.
+- Runtime Validation.
+- OpenAPI.
+- AsyncAPI.
+- Schema Evolution.
+- Authentication Flows.
+- Authorization Boundaries.
+- Client State.
+- Server State.
+- Data Synchronization.
+- Optimistic Updates.
+- Error Propagation.
+- Correlation Identifiers.
+- End-to-End Observability.
+- Contract Testing.
+- Backward Compatibility.
+- Deployment Coordination.
+- Independent Deployment.
+- Multi-tenancy.
+- Workspace Isolation.
+
+Исследовать риски чрезмерного совместного использования моделей между frontend и backend.
+
+---
+
+# 45. Практические архитектурные примеры
+
+Создать несколько сквозных учебных примеров.
+
+Примеры должны демонстрировать переход от бизнес-требований к архитектуре системы, затем к модулям, компонентам, контрактам и реализации.
+
+## Example 1 — Simple CRUD Application
+
+Показать минимально достаточную архитектуру без неоправданных абстракций.
+
+## Example 2 — Modular Business Application
+
+Показать модульный монолит с несколькими бизнес-модулями, публичными контрактами, владением данными и контролем зависимостей.
+
+## Example 3 — Complex Domain Application
+
+Показать применение Domain-Driven Design, Aggregate, Value Object, Domain Event, Repository и бизнес-инвариантов.
+
+## Example 4 — Integration-Heavy Application
+
+Показать взаимодействие с внешними API, адаптеры, обработку ошибок, таймауты, повторные запросы и идемпотентность.
+
+## Example 5 — Distributed Application
+
+Показать обоснованный переход к распределённой архитектуре, асинхронное взаимодействие, Transactional Outbox, Saga и согласованность данных.
+
+## Example 6 — Document Management Platform
+
+Рассмотреть условную платформу управления документами.
+
+Возможные функциональные области:
+
+- Identity and Access Management.
+- Users.
+- Workspaces.
+- Documents.
+- Document Templates.
+- Document Editor.
+- Workflows.
+- Permissions.
+- Notifications.
+- Billing.
+- Audit.
+- File Storage.
+- External Integrations.
+
+Это предварительный список функциональных областей, а не заранее утверждённые Bounded Contexts.
+
+Необходимо обосновать реальные архитектурные границы на основании требований, бизнес-правил, владения данными и характера изменений.
+
+Для каждого примера создать:
+
+- Business Context.
+- Requirements.
+- Quality Attributes.
+- Architecture Drivers.
+- C4 Diagrams.
+- Domain Model.
+- Module Map.
+- Dependency Graph.
+- Module Design Specifications.
+- API Contracts.
+- Runtime Flows.
+- Failure Scenarios.
+- Security Model.
+- Architecture Decisions.
+- Trade-off Analysis.
+- Implementation Examples.
+- Tests.
+- Architecture Fitness Functions.
+- Evolution Strategy.
+
+Все самостоятельно разработанные примеры должны быть явно обозначены как учебные иллюстрации, а не примеры, заимствованные из книг.
+
+---
+
+# 46. Архитектурные правила и автоматизированная проверка
+
+Необходимо исследовать способы преобразования архитектурных требований в проверяемые правила.
+
+Примеры:
+
+- Запрет циклических зависимостей между модулями.
+- Запрет доступа к внутренним компонентам другого модуля.
+- Контроль публичных API модулей.
+- Контроль направления зависимостей.
+- Запрет прямой зависимости доменной логики от инфраструктуры, если выбрана соответствующая архитектура.
+- Контроль разрешённых зависимостей между слоями.
+- Контроль зависимостей frontend-функциональных областей.
+- Контроль обратной совместимости API.
+- Проверка схем событий.
+- Проверка изоляции арендаторов.
+- Проверка бизнес-инвариантов.
+- Проверка идемпотентности.
+- Проверка требований производительности.
+- Проверка требований безопасности.
+
+Исследовать инструменты:
+
+- ESLint.
+- TypeScript Compiler.
+- Dependency Cruiser.
+- Nx Module Boundary Rules.
+- Madge.
+- Vitest.
+- Jest.
+- Playwright.
+- Property-Based Testing Libraries.
+- Mutation Testing Tools.
+- OpenAPI Validation Tools.
+- Contract Testing Tools.
+- Static Analysis Tools.
+- Software Composition Analysis Tools.
+- Architecture Testing Tools.
+
+Не выбирать инструменты автоматически. Сначала определить архитектурные требования, затем подобрать подходящий механизм проверки.
+
+---
+
+# 47. Структура базы знаний
+
+Создать расширяемую файловую структуру в Markdown.
+
+Предварительная структура:
+
+```
+software-architecture-engineering/
+│
+├── README.md
+├── AGENTS.md
+├── CONTRIBUTING.md
+├── KNOWLEDGE-MAP.md
+├── GLOSSARY.md
+├── ROADMAP.md
+├── CHANGELOG.md
+│
+├── 00-research/
+│   ├── research-methodology.md
+│   ├── evidence-classification.md
+│   ├── source-verification.md
+│   ├── source-registry.md
+│   ├── source-coverage.md
+│   ├── research-gaps.md
+│   └── conflicting-recommendations.md
+│
+├── 01-foundations/
+│   ├── computer-science/
+│   ├── algorithms/
+│   ├── data-structures/
+│   ├── programming-paradigms/
+│   ├── object-oriented-programming/
+│   ├── functional-programming/
+│   └── type-systems/
+│
+├── 02-design-principles/
+│   ├── solid/
+│   ├── grasp/
+│   ├── component-principles/
+│   ├── information-hiding/
+│   ├── coupling-and-cohesion/
+│   └── general-principles/
+│
+├── 03-clean-code/
+│   ├── naming/
+│   ├── functions/
+│   ├── classes/
+│   ├── interfaces/
+│   ├── complexity/
+│   ├── error-handling/
+│   └── maintainability/
+│
+├── 04-design-patterns/
+│   ├── creational/
+│   ├── structural/
+│   ├── behavioral/
+│   └── additional/
+│
+├── 05-refactoring/
+│   ├── techniques/
+│   ├── code-smells/
+│   ├── anti-patterns/
+│   └── technical-debt/
+│
+├── 06-requirements-engineering/
+│   ├── functional-requirements/
+│   ├── non-functional-requirements/
+│   ├── architecture-drivers/
+│   └── quality-attribute-scenarios/
+│
+├── 07-domain-driven-design/
+│   ├── strategic-design/
+│   ├── tactical-design/
+│   ├── domain-discovery/
+│   ├── domain-modeling/
+│   └── context-mapping/
+│
+├── 08-system-architecture/
+│   ├── high-level-design/
+│   ├── architectural-styles/
+│   ├── architecture-patterns/
+│   ├── system-boundaries/
+│   └── technology-selection/
+│
+├── 09-modular-architecture/
+│   ├── decomposition/
+│   ├── module-boundaries/
+│   ├── contracts/
+│   ├── dependencies/
+│   ├── data-ownership/
+│   └── module-communication/
+│
+├── 10-component-architecture/
+│   ├── low-level-design/
+│   ├── responsibility-assignment/
+│   ├── interface-design/
+│   ├── object-collaboration/
+│   └── runtime-behavior/
+│
+├── 11-enterprise-patterns/
+│
+├── 12-integration-architecture/
+│   ├── api-design/
+│   ├── messaging/
+│   ├── events/
+│   ├── contracts/
+│   └── integration-patterns/
+│
+├── 13-data-architecture/
+│   ├── data-modeling/
+│   ├── databases/
+│   ├── transactions/
+│   ├── consistency/
+│   ├── concurrency/
+│   └── data-lifecycle/
+│
+├── 14-distributed-systems/
+│   ├── distributed-patterns/
+│   ├── consistency/
+│   ├── consensus/
+│   ├── coordination/
+│   └── failure-handling/
+│
+├── 15-quality-attributes/
+│   ├── iso-25010/
+│   ├── maintainability/
+│   ├── performance/
+│   ├── scalability/
+│   ├── security/
+│   ├── reliability/
+│   ├── flexibility/
+│   └── testability/
+│
+├── 16-performance-engineering/
+│   ├── profiling/
+│   ├── benchmarking/
+│   ├── frontend/
+│   ├── backend/
+│   └── databases/
+│
+├── 17-scalability/
+│
+├── 18-reliability-engineering/
+│
+├── 19-security-architecture/
+│
+├── 20-testing-and-verification/
+│
+├── 21-software-metrics/
+│
+├── 22-architecture-evaluation/
+│   ├── atam/
+│   ├── attribute-driven-design/
+│   ├── trade-offs/
+│   ├── risk-analysis/
+│   └── fitness-functions/
+│
+├── 23-architecture-documentation/
+│   ├── c4-model/
+│   ├── arc42/
+│   ├── uml/
+│   └── architecture-decision-records/
+│
+├── 24-evolutionary-architecture/
+│
+├── 25-devops-and-infrastructure/
+│
+├── 26-observability-and-operations/
+│
+├── 27-engineering-economics/
+│
+├── 28-technology-guides/
+│   ├── typescript/
+│   ├── angular/
+│   ├── nestjs/
+│   ├── nodejs/
+│   ├── postgresql/
+│   └── full-stack/
+│
+├── 29-methodologies/
+│   ├── system-design/
+│   ├── module-design/
+│   ├── component-design/
+│   ├── architecture-review/
+│   ├── code-review/
+│   └── refactoring/
+│
+├── 30-templates/
+│   ├── system-design.md
+│   ├── module-design-lightweight.md
+│   ├── module-design-standard.md
+│   ├── module-design-comprehensive.md
+│   ├── component-design.md
+│   ├── architecture-decision-record.md
+│   ├── quality-attribute-scenario.md
+│   ├── architecture-review.md
+│   ├── code-review.md
+│   ├── threat-model.md
+│   ├── performance-analysis.md
+│   ├── trade-off-analysis.md
+│   ├── risk-assessment.md
+│   └── production-readiness-review.md
+│
+├── 31-examples/
+│   ├── simple-crud/
+│   ├── modular-monolith/
+│   ├── complex-domain/
+│   ├── integration-heavy/
+│   ├── distributed-system/
+│   └── document-management-platform/
+│
+├── 32-architecture-verification/
+│   ├── dependency-rules/
+│   ├── fitness-functions/
+│   ├── static-analysis/
+│   └── automated-checks/
+│
+├── 33-agent-skills/
+│   ├── system-architect/
+│   ├── module-architect/
+│   ├── component-architect/
+│   ├── software-design-expert/
+│   ├── architecture-reviewer/
+│   ├── domain-modeling-expert/
+│   ├── performance-engineer/
+│   ├── security-architect/
+│   ├── reliability-engineer/
+│   ├── refactoring-expert/
+│   └── quality-engineer/
+│
+└── references/
+    ├── books.md
+    ├── standards.md
+    ├── research-papers.md
+    ├── official-documentation.md
+    ├── author-publications.md
+    └── bibliography.md
+```
+
+Эта структура является предварительной.
+
+В процессе исследования допускается её улучшение, если изменения обоснованы и повышают полноту, логичность, удобство навигации и сопровождаемость базы знаний.
+
+Не создавать большое количество пустых файлов только ради соответствия структуре.
+
+---
+
+# 48. Формат хранения знаний
+
+Использовать Markdown и структурированные YAML Front Matter.
+
+Каждая самостоятельная концепция должна иметь стабильный уникальный идентификатор.
+
+Пример:
+
+```
+---
+id: design-patterns.behavioral.strategy
+title: Strategy
+category: design-pattern
+subcategory: behavioral
+architecture_levels:
+  - component
+  - object
+quality_attributes:
+  - maintainability
+  - flexibility
+status: verified
+source_type: primary-literature
+references:
+  - gof-design-patterns
+  - refactoring-guru-strategy
+related:
+  - design-principles.solid.ocp
+  - design-patterns.behavioral.state
+  - design-patterns.structural.adapter
+---
+```
+
+Разработать единую схему метаданных.
+
+Необходимо обеспечить:
+
+- Стабильные идентификаторы.
+- Перекрёстные ссылки.
+- Отсутствие дублирования определений.
+- Возможность поиска.
+- Возможность машинной обработки.
+- Возможность автоматической валидации.
+- Возможность построения графа знаний.
+- Возможность использования через Retrieval-Augmented Generation.
+- Возможность выборочной загрузки знаний AI-агентами.
+- Возможность обновления отдельных концепций.
+- Отслеживание источников.
+- Отслеживание статуса проверки.
+
+Не дублировать одинаковые определения во множестве файлов. Использовать ссылки на канонические документы.
+
+---
+
+# 49. Реестр источников
+
+Создать централизованный Source Registry.
+
+Для каждого источника хранить:
+
+- Source ID.
+- Title.
+- Author.
+- Publisher.
+- Publication Year.
+- Edition.
+- Source Type.
+- Primary or Secondary Source.
+- Official URL.
+- DOI.
+- ISBN.
+- License.
+- Access Status.
+- Verification Status.
+- Last Verified Date.
+- Available Chapters.
+- Available Sections.
+- Covered Topics.
+- Limitations.
+- Notes.
+
+Статусы доступности могут включать:
+
+- Full Open Access.
+- Partial Open Access.
+- Official Abstract.
+- Official Table of Contents.
+- Licensed Access.
+- User-Provided Source.
+- Paywalled.
+- Unavailable.
+- Not Yet Verified.
+
+Не использовать источник как подтверждение конкретного утверждения, если соответствующий материал фактически не был доступен для изучения.
+
+---
+
+# 50. Knowledge Coverage Matrix
+
+Создать матрицу полноты базы знаний.
+
+Использовать SWEBOK, ISO/IEC 25010, материалы Software Engineering Institute и другие признанные классификации как независимые ориентиры полноты.
+
+Для каждой области определить:
+
+- Наличие документации.
+- Наличие первоисточников.
+- Глубину исследования.
+- Наличие практических примеров.
+- Наличие контрпримеров.
+- Наличие анализа компромиссов.
+- Наличие способов проверки.
+- Наличие связанных концепций.
+- Наличие архитектурных шаблонов.
+- Статус завершённости.
+- Нерешённые вопросы.
+
+Статусы:
+
+- Planned.
+- Researching.
+- Draft.
+- Partially Verified.
+- Verified.
+- Reviewed.
+- Complete.
+- Needs Update.
+
+Не считать раздел завершённым только потому, что для него существует Markdown-файл.
+
+---
+
+# 51. AI Agent Architecture Skills
+
+После формирования фундаментальной базы знаний необходимо разработать специализированные AI Skills.
+
+Необходимо проверить актуальные официальные требования к формату Agent Skills, поддерживаемому Codex и другими целевыми агентами.
+
+Не создавать произвольный формат, выдавая его за официальный стандарт.
+
+Каждый Skill должен использовать принцип Progressive Disclosure и загружать только знания, необходимые для конкретной задачи.
+
+Не помещать всю базу знаний в один огромный системный промпт.
+
+## System Architect Skill
+
+Ответственность:
+
+- System Design.
+- High-Level Design.
+- Architecture Drivers.
+- System Boundaries.
+- Technology Selection.
+- Architecture Styles.
+- Integration Architecture.
+- Deployment Architecture.
+- Architecture Trade-offs.
+
+## Module Architect Skill
+
+Ответственность:
+
+- Modular Decomposition.
+- Module Boundaries.
+- Responsibilities.
+- Public Contracts.
+- Data Ownership.
+- Dependency Rules.
+- Module Communication.
+- Module Design Specification.
+
+## Component Architect Skill
+
+Ответственность:
+
+- Low-Level Design.
+- Component Design.
+- Interfaces.
+- Services.
+- Use Cases.
+- State Management.
+- Runtime Behavior.
+- Component Collaboration.
+
+## Software Design Expert Skill
+
+Ответственность:
+
+- SOLID.
+- GRASP.
+- Object-Oriented Design.
+- Functional Design.
+- Design Patterns.
+- Responsibility Assignment.
+- Clean Code.
+- Complexity Management.
+
+## Domain Modeling Expert Skill
+
+Ответственность:
+
+- Domain Discovery.
+- Strategic Design.
+- Tactical Design.
+- Bounded Contexts.
+- Domain Models.
+- Business Invariants.
+- Aggregates.
+- Domain Events.
+
+## Architecture Reviewer Skill
+
+Ответственность:
+
+- Architecture Evaluation.
+- Dependency Analysis.
+- Boundary Verification.
+- Quality Attributes.
+- Architecture Trade-offs.
+- Architecture Risks.
+- Architecture Decision Review.
+- Architecture Fitness Functions.
+
+## Performance Engineer Skill
+
+Ответственность:
+
+- Profiling.
+- Benchmarking.
+- Algorithm Analysis.
+- Bottleneck Analysis.
+- Resource Optimization.
+- Database Performance.
+- Frontend Performance.
+- Backend Performance.
+
+## Security Architect Skill
+
+Ответственность:
+
+- Threat Modeling.
+- Security Requirements.
+- Trust Boundaries.
+- Authentication.
+- Authorization.
+- Access Control.
+- Data Protection.
+- Security Verification.
+
+## Reliability Engineer Skill
+
+Ответственность:
+
+- Failure Analysis.
+- Reliability.
+- Availability.
+- Resilience.
+- Recovery.
+- Observability.
+- Operational Readiness.
+
+## Refactoring Expert Skill
+
+Ответственность:
+
+- Code Smells.
+- Anti-patterns.
+- Technical Debt.
+- Dependency Refactoring.
+- Architecture Refactoring.
+- Behavior Preservation.
+- Safe Incremental Changes.
+
+## Quality Engineer Skill
+
+Ответственность:
+
+- Testing Strategy.
+- Verification.
+- Software Metrics.
+- Quality Attribute Scenarios.
+- Acceptance Criteria.
+- Architecture Tests.
+- Quality Gates.
+
+Для каждого Skill необходимо определить:
+
+- Назначение.
+- Условия активации.
+- Входные данные.
+- Необходимые знания.
+- Последовательность работы.
+- Правила принятия решений.
+- Ограничения.
+- Выходные артефакты.
+- Критерии качества.
+- Критерии завершённости.
+- Ссылки на соответствующие разделы базы знаний.
+
+---
+
+# 52. AGENTS.md
+
+Создать корневой AGENTS.md, содержащий фундаментальные правила работы с архитектурной базой знаний.
+
+AGENTS.md должен оставаться компактным и направлять агента к соответствующим документам и Skills.
+
+Он должен содержать правила:
+
+1. Сначала понять проблему и требования.
+2. Изучить существующую архитектуру.
+3. Определить архитектурный уровень задачи.
+4. Определить затрагиваемые модули и границы.
+5. Изучить существующие контракты.
+6. Определить характеристики качества.
+7. Найти применимые инженерные принципы.
+8. Не применять паттерны без необходимости.
+9. Рассмотреть альтернативы.
+10. Оценить компромиссы.
+11. Избегать неоправданной сложности.
+12. Не нарушать существующие архитектурные границы без обоснования.
+13. Не создавать циклические зависимости.
+14. Не изменять публичные контракты без анализа совместимости.
+15. Не создавать абстракции исключительно ради абстракций.
+16. Не создавать интерфейсы автоматически для каждого класса.
+17. Не выделять микросервисы без обоснования.
+18. Не оптимизировать производительность без требований или измерений.
+19. Не скрывать неопределённость.
+20. Проверять существенные предположения.
+21. Учитывать безопасность и сценарии отказа.
+22. Сохранять существующее поведение при рефакторинге.
+23. Проверять реализацию тестами.
+24. Документировать существенные архитектурные решения.
+25. Использовать проверенные первоисточники.
+26. Не выдавать субъективные рекомендации за факты.
+27. Предпочитать минимально достаточную сложность.
+28. Обеспечивать сопровождаемость и эволюцию архитектуры.
+29. Учитывать стоимость реализации и сопровождения.
+30. Проверять соответствие результата требованиям.
+
+---
+
+# 53. Decision Support System
+
+На основе базы знаний необходимо разработать систему поддержки архитектурных решений.
+
+Она должна помогать выбирать между альтернативными подходами.
+
+Примеры вопросов:
+
+- Нужен ли интерфейс для данного компонента?
+- Нужна ли отдельная фабрика?
+- Когда использовать Factory Method?
+- Когда использовать Strategy?
+- Когда использовать State?
+- Когда использовать Adapter?
+- Когда использовать Facade?
+- Когда использовать Decorator?
+- Когда использовать Repository?
+- Когда достаточно Transaction Script?
+- Когда необходим Domain Model?
+- Когда использовать Value Object?
+- Когда выделять Aggregate?
+- Когда использовать Domain Event?
+- Когда использовать прямой вызов?
+- Когда использовать Event Bus?
+- Когда использовать Message Broker?
+- Когда использовать CQRS?
+- Когда использовать Event Sourcing?
+- Когда использовать кеширование?
+- Когда использовать асинхронную обработку?
+- Когда использовать отдельный сервис?
+- Когда использовать модульный монолит?
+- Когда переходить к микросервисам?
+- Когда использовать Clean Architecture?
+- Когда достаточно простой слоистой архитектуры?
+- Когда использовать функциональное проектирование?
+- Когда использовать объектно-ориентированное проектирование?
+- Когда необходима дополнительная абстракция?
+- Когда абстракция ухудшает дизайн?
+- Когда необходим рефакторинг?
+- Когда необходима оптимизация?
+
+Для каждого вопроса сформировать:
+
+- Контекст.
+- Диагностические вопросы.
+- Критерии выбора.
+- Предпосылки.
+- Возможные решения.
+- Компромиссы.
+- Противопоказания.
+- Альтернативы.
+- Ссылки на источники.
+- Способы проверки результата.
+
+Не создавать жёсткие универсальные деревья решений там, где выбор зависит от множества контекстных факторов.
+
+---
+
+# 54. Architecture Review Framework
+
+Разработать методологию архитектурного ревью.
+
+Ревью должно охватывать:
+
+- Соответствие бизнес-требованиям.
+- Соответствие архитектурным требованиям.
+- Корректность границ системы.
+- Корректность границ модулей.
+- Распределение ответственности.
+- Владение данными.
+- Направление зависимостей.
+- Циклические зависимости.
+- Публичные контракты.
+- Инкапсуляцию.
+- Связанность.
+- Внутреннюю связность.
+- Сложность.
+- Производительность.
+- Безопасность.
+- Надёжность.
+- Тестируемость.
+- Масштабируемость.
+- Наблюдаемость.
+- Сопровождаемость.
+- Расширяемость.
+- Обратную совместимость.
+- Сценарии отказа.
+- Технический долг.
+- Эксплуатационную сложность.
+- Экономическую целесообразность.
+
+Для каждого обнаруженного недостатка указывать:
+
+- Описание проблемы.
+- Местоположение.
+- Подтверждающие данные.
+- Нарушенное требование или принцип.
+- Первоисточник принципа.
+- Реальные последствия.
+- Вероятность возникновения проблемы.
+- Потенциальное влияние.
+- Приоритет.
+- Возможные варианты исправления.
+- Стоимость исправления.
+- Риски исправления.
+- Способ проверки.
+
+Не объявлять архитектурное решение ошибочным только потому, что оно отличается от предпочтительного паттерна.
+
+---
+
+# 55. Требования к языку и оформлению
+
+Основной язык объяснений — русский.
+
+Оригинальные инженерные термины, названия паттернов, принципов, стандартов, методологий и книг сохранять на английском языке.
+
+При первом использовании сложного термина предоставлять русское объяснение.
+
+Примеры программного кода, идентификаторы, имена классов, интерфейсов, функций и файлов использовать на английском языке.
+
+Структура файлов должна быть удобной для международной команды и AI-агентов.
+
+Использовать ясный профессиональный инженерный язык.
+
+Избегать:
+
+- Маркетинговых формулировок.
+- Необоснованных категоричных утверждений.
+- Повторений.
+- Искусственного увеличения объёма.
+- Поверхностных определений.
+- Необоснованного упрощения.
+- Избыточных абстракций.
+- Терминологии без объяснения.
+
+---
+
+# 56. Порядок выполнения работы
+
+Задача имеет большой объём и должна выполняться последовательно, с сохранением прогресса.
+
+## Phase 1 — Repository Discovery
+
+Если работа выполняется в существующем репозитории:
+
+- Изучить структуру репозитория.
+- Изучить существующие инструкции AGENTS.md.
+- Изучить существующую документацию.
+- Проверить наличие существующих Skills.
+- Определить ограничения среды.
+- Не удалять и не перезаписывать существующие материалы без необходимости.
+
+## Phase 2 — Research Planning
+
+Создать:
+
+- Research Plan.
+- Source Registry.
+- Knowledge Map.
+- Knowledge Coverage Matrix.
+- Research Roadmap.
+- Research Backlog.
+- Evidence Classification.
+
+Определить приоритеты исследования и зависимости между областями знаний.
+
+## Phase 3 — Primary Source Research
+
+Проверить официальные источники.
+
+Определить доступность материалов.
+
+Изучить открытые источники.
+
+Зафиксировать ограничения доступа.
+
+Проверить оригинальные определения.
+
+Выявить противоречия между источниками.
+
+Не подменять недоступные книги выдуманным содержанием.
+
+## Phase 4 — Foundations
+
+Подготовить фундаментальные разделы:
+
+- Computer Science.
+- Programming Paradigms.
+- Object-Oriented Programming.
+- Functional Programming.
+- SOLID.
+- GRASP.
+- Design Principles.
+- Clean Code.
+- Design Patterns.
+- Refactoring.
+
+## Phase 5 — Architecture
+
+Подготовить разделы:
+
+- Requirements Engineering.
+- Domain-Driven Design.
+- High-Level Design.
+- Modular Architecture.
+- Low-Level Design.
+- Enterprise Patterns.
+- Integration Architecture.
+- Data Architecture.
+- Distributed Systems.
+
+## Phase 6 — Quality Engineering
+
+Подготовить разделы:
+
+- Quality Attributes.
+- Performance.
+- Scalability.
+- Reliability.
+- Security.
+- Testing.
+- Software Metrics.
+
+## Phase 7 — Architecture Governance
+
+Подготовить разделы:
+
+- Architecture Evaluation.
+- Architecture Trade-offs.
+- Architecture Documentation.
+- Evolutionary Architecture.
+- DevOps.
+- Observability.
+- Engineering Economics.
+
+## Phase 8 — Methodologies and Templates
+
+Разработать:
+
+- System Design Methodology.
+- Module Design Methodology.
+- Component Design Methodology.
+- Architecture Review Methodology.
+- Code Review Methodology.
+- Refactoring Methodology.
+- Decision Support System.
+- Architecture Decision Record Templates.
+- Quality Attribute Scenario Templates.
+- Architecture Verification Templates.
+
+## Phase 9 — Practical Examples
+
+Создать сквозные примеры архитектуры и реализации.
+
+Проверить примеры кода, если доступна соответствующая среда.
+
+Не обозначать код как протестированный, если он не был фактически выполнен.
+
+## Phase 10 — AI Skills
+
+Создать специализированные Skills.
+
+Разработать AGENTS.md.
+
+Обеспечить Progressive Disclosure.
+
+Связать Skills с базой знаний.
+
+## Phase 11 — Validation
+
+Провести комплексную проверку:
+
+- Полноты.
+- Достоверности.
+- Источников.
+- Терминологии.
+- Перекрёстных ссылок.
+- Отсутствия противоречий.
+- Корректности классификации.
+- Корректности примеров.
+- Практической применимости.
+- Архитектурной согласованности.
+- Удобства использования AI-агентами.
+
+## Phase 12 — Final Report
+
+Подготовить итоговый отчёт.
+
+Указать:
+
+- Что было исследовано.
+- Какие источники фактически изучены.
+- Какие источники недоступны.
+- Какие разделы завершены.
+- Какие разделы требуют дальнейшей работы.
+- Какие концепции имеют недостаточное подтверждение.
+- Какие противоречия обнаружены.
+- Какие методологии разработаны.
+- Какие шаблоны созданы.
+- Какие Skills созданы.
+- Какие автоматизированные проверки выполнены.
+- Какие ограничения существуют.
+- Какие следующие шаги рекомендуются.
+
+---
+
+# 57. Управление длительной задачей
+
+Не пытаться выполнить весь объём поверхностно за один проход.
+
+Создать механизм сохранения прогресса между сессиями Codex.
+
+Использовать:
+
+- ROADMAP.md.
+- RESEARCH-STATUS.md.
+- KNOWLEDGE-MAP.md.
+- SOURCE-REGISTRY.md.
+- COVERAGE-MATRIX.md.
+- RESEARCH-BACKLOG.md.
+- CHANGELOG.md.
+
+После завершения каждого этапа:
+
+- Обновлять статус.
+- Фиксировать изученные источники.
+- Фиксировать созданные документы.
+- Фиксировать результаты проверки.
+- Фиксировать нерешённые вопросы.
+- Фиксировать следующий этап.
+- Проверять согласованность базы знаний.
+
+При продолжении работы в новой сессии агент должен сначала изучить сохранённый статус, а затем продолжить с соответствующего этапа.
+
+Не начинать исследование заново без необходимости.
+
+Не считать задачу полностью завершённой, пока критерии завершённости не выполнены.
+
+---
+
+# 58. Definition of Done
+
+Работа считается завершённой, когда:
+
+- Создана структурированная база инженерных знаний.
+- Охвачены фундаментальные области программной инженерии.
+- Охвачена высокоуровневая архитектура.
+- Охвачена модульная архитектура.
+- Охвачена низкоуровневая архитектура.
+- Охвачено проектирование отдельных компонентов.
+- Охвачено объектно-ориентированное и функциональное проектирование.
+- Описаны SOLID и GRASP.
+- Описаны классические паттерны Gang of Four.
+- Описаны архитектурные и корпоративные паттерны.
+- Описано Domain-Driven Design.
+- Описаны интеграционные и распределённые паттерны.
+- Описаны характеристики качества.
+- Описаны архитектурные компромиссы.
+- Описаны методы оценки архитектуры.
+- Описаны способы измерения качества.
+- Описаны способы автоматизированной проверки архитектуры.
+- Создана методология проектирования систем.
+- Создана методология проектирования модулей.
+- Создана методология проектирования компонентов.
+- Создана методология архитектурного ревью.
+- Созданы шаблоны архитектурных документов.
+- Созданы практические примеры.
+- Создан реестр проверенных источников.
+- Создана матрица полноты знаний.
+- Созданы перекрёстные ссылки между концепциями.
+- Создана система поддержки архитектурных решений.
+- Созданы специализированные AI Skills.
+- Создан компактный AGENTS.md.
+- Выполнена проверка достоверности.
+- Выполнена проверка внутренних ссылок.
+- Выполнена проверка метаданных.
+- Выполнена доступная проверка примеров кода.
+- Все ограничения исследования явно задокументированы.
+- Все неподтверждённые утверждения соответствующим образом обозначены.
+- База знаний может поддерживаться, расширяться и обновляться без полной переработки.
+
+---
+
+# 59. Основополагающая инженерная философия
+
+Вся создаваемая система знаний должна руководствоваться следующей философией.
+
+Хорошая архитектура — это не максимальное количество паттернов, слоёв, интерфейсов, абстракций или микросервисов.
+
+Хорошая архитектура — это архитектура, которая обеспечивает необходимые характеристики качества при минимально достаточной сложности, учитывая бизнес-требования, технические ограничения, стоимость разработки, стоимость сопровождения и возможность дальнейшего развития.
+
+Архитектурное решение должно быть обоснованным, проверяемым и соответствующим контексту.
+
+Необходимо стремиться к тому, чтобы:
+
+- Простые задачи решались простыми средствами.
+- Сложные задачи имели достаточную архитектурную структуру.
+- Изменения были локализованы.
+- Зависимости были контролируемыми.
+- Контракты были явными.
+- Ответственность была определённой.
+- Бизнес-правила были защищены от неоправданного влияния технических деталей.
+- Производительность измерялась.
+- Безопасность проектировалась.
+- Надёжность проверялась.
+- Сложность управлялась.
+- Архитектура могла эволюционировать.
+- Инженерные решения были объяснимыми.
+- Качество программного обеспечения можно было проверять объективными критериями там, где это возможно.
+
+Необходимо использовать архитектурные паттерны и инженерные принципы как средства решения проблем, а не как обязательные элементы любой реализации.
+
+---
+
+# 60. Начало выполнения
+
+Приступай к работе.
+
+Сначала исследуй текущий репозиторий и существующие инструкции, если они имеются.
+
+Затем:
+
+1. Определи подходящую структуру проекта.
+2. Проверь доступность фундаментальных первоисточников.
+3. Создай реестр источников.
+4. Создай карту знаний.
+5. Создай матрицу полноты.
+6. Создай подробный план исследования.
+7. Зафиксируй критерии качества и достоверности.
+8. Начни последовательное формирование базы знаний.
+
+Не ограничивайся созданием плана или файловой структуры. После подготовки плана переходи к фактическому исследованию и наполнению базы знаний.
+
+Работай автономно в пределах доступных инструментов и разрешений.
+
+Если отсутствует доступ к определённому источнику, зафиксируй ограничение и продолжай исследование других доступных первоисточников.
+
+Не выдумывай отсутствующую информацию.
+
+При обнаружении новых признанных источников, научных работ, стандартов или инженерных концепций, которые существенно повышают полноту базы знаний, добавляй их с обоснованием.
+
+Предложенная структура не является ограничением для исследования. Она является минимальной исходной спецификацией, которую необходимо развивать на основании проверенных знаний.
+
+Конечный результат должен представлять собой не набор разрозненных конспектов, а полноценный Software Architecture & Engineering Framework, пригодный для систематического проектирования, реализации, оценки и эволюции программного обеспечения людьми и AI-агентами.
+
+## **Что получится в конечном итоге**
+
+Я намеренно расширил задачу по сравнению с предыдущим обсуждением. Добавил научные первоисточники, Attribute-Driven Design, Design by Contract, архитектурные метрики, функциональное программирование, инженерную экономику, распределённые системы, frontend-архитектуру и автоматизированный контроль архитектурных ограничений.
+
+Концепция конечной инженерной системы знаний.
+
+**Рекомендую создать для этого отдельный Git-репозиторий**, независимый от конкретного приложения. Впоследствии ты сможешь подключать его к DocuFlow, другим своим проектам и агентам разработки.
+
+Для выполнения такой задачи в Codex я бы использовал высокий или максимальный доступный уровень reasoning effort. Исследование достаточно масштабное, поэтому в промпте специально предусмотрены сохранение прогресса, продолжение между сессиями и проверка полноты знаний.
+
+Важно: это пока техническое задание на исследование и создание базы знаний, а не сама завершённая база. Дополнительные источники и концепции, включённые в промпт, агенту предстоит проверить по первоисточникам.

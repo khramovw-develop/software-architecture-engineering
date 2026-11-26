@@ -1,0 +1,12 @@
+{
+  "python": "3.14.7",
+  "sqlite": "3.54.1",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "qa01": {
+    "seconds": 1800,
+    "offered": 36000,
+    "visible": 36000,
+    "p99_seconds": 0.090077,
+    "max_seconds": 0.414472
+  }
+}
